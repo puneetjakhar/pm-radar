@@ -5818,5 +5818,15 @@
   "fit": "Matches location and product-heavy environment",
   "gap": "Requires engineering expertise and coding proficiency",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=b116613aecbf773d": {
+  "fit": "Strong industry overlap with energy/chemicals background.",
+  "gap": "Requires 6+ years experience; lacks chemical sector PM.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4501187231": {
+  "fit": "Great seniority level match post-MBA",
+  "gap": "Real estate finance domain, missing job description",
+  "by": "gemini-3.5-flash"
  }
 }
