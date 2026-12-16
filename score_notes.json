@@ -5808,5 +5808,15 @@
   "fit": "Strong offshore energy background match",
   "gap": "Lead level exceeds post-MBA experience",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4502131553": {
+  "fit": "MBA, analytical, mobility domain, some product exposure",
+  "gap": "Lacks full product management experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502120012": {
+  "fit": "Matches location and product-heavy environment",
+  "gap": "Requires engineering expertise and coding proficiency",
+  "by": "gemini-3.1-flash-lite"
  }
 }
