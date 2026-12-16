@@ -5863,5 +5863,25 @@
   "fit": "Matches domain interest; exceeds seniority.",
   "gap": "Lacks sufficient full-time product management experience.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503230152": {
+  "fit": "Domain match, MBA, leadership",
+  "gap": "Limited product management experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503200433": {
+  "fit": "Matches junior level and product focus.",
+  "gap": "Requires fluency in Dutch language.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502168154": {
+  "fit": "Strong operational background and technical aptitude.",
+  "gap": "Requires deeper software program management experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503077173": {
+  "fit": "Matches 'Product Owner' and analytical data background.",
+  "gap": "Lack of dedicated, long-term software product experience.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
