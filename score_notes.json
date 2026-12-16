@@ -5833,5 +5833,35 @@
   "fit": "Aligns with entry-level product management aspirations.",
   "gap": "Lack of Dutch; focus on produce distribution.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4501169807": {
+  "fit": "MBA, analytical, mobility domain",
+  "gap": "Limited product ownership experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=e2229a6e4c45890c": {
+  "fit": "Strong fit for analytical/process optimization background.",
+  "gap": "Requires 3 years professional analysis experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502170022": {
+  "fit": "Entry-level role, potentially close to product.",
+  "gap": "Title is vague; likely not core product.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=0dfeaa0ffdd411e7": {
+  "fit": "Location near Rotterdam, business strategy background",
+  "gap": "Dutch language required, physical agriculture domain",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=b4ef1c568024e49a": {
+  "fit": "strong analytics, cross‑functional experience",
+  "gap": "radar domain, limited direct product track record",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4464524069": {
+  "fit": "Matches domain interest; exceeds seniority.",
+  "gap": "Lacks sufficient full-time product management experience.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
