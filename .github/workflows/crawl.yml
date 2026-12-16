@@ -1,0 +1,147 @@
+name: Hourly Product Roles Crawl + Notify
+
+# Hourly schedule. Times are UTC; GitHub
+# cron has no DST. Daily 24h summary: 20:30 Amsterdam time, sent by whichever run is
+# due (see the daily step), not by a fixed cron.
+#
+# Required GitHub Secrets:
+#   GMAIL_APP_PASSWORD  — Gmail app password for the sending account
+#   GH_PAT              — Personal Access Token with repo scope (used only for the
+#                         cross-repo Pages deploy step; checkout uses github.token)
+#   ANTHROPIC_API_KEY, SENDER_EMAIL, NOTIFY_EMAIL — scoring and email delivery
+
+on:
+  schedule:
+    - cron: '19 6-19 * * *'        # hourly through the day, offset :19: new roles email
+    - cron: '19 22 * * *'          # late evening: new roles email
+    - cron: '19 20 * * *'          # ~21:00 Amsterdam (CET): new roles email
+  workflow_dispatch:
+    inputs:
+      daily:
+        description: 'Send daily report'
+        required: false
+        default: 'false'
+
+jobs:
+  crawl-and-notify:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+        with:
+          token: ${{ github.token }}
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Cache pip dependencies
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/pip
+          key: ${{ runner.os }}-pip-${{ hashFiles('requirements.txt') }}
+          restore-keys: ${{ runner.os }}-pip-
+
+      - name: Cache Playwright browsers
+        uses: actions/cache@v4
+        id: playwright-cache
+        with:
+          path: ~/.cache/ms-playwright
+          key: ${{ runner.os }}-playwright-chromium
+
+      - name: Install dependencies
+        run: pip install -q requests beautifulsoup4 python-jobspy pandas lxml playwright anthropic
+
+      # Retries because an unreachable Ubuntu apt mirror (seen 2026-11-11)
+      # can fail the whole run. If apt stays down, fall back to the browser alone:
+      # ubuntu-latest already ships Chromium's runtime libraries.
+      - name: Install Playwright chromium + system deps
+        run: |
+          # Each attempt is capped at 4 min: a dead mirror otherwise stalls apt for ~10 min.
+          for i in 1 2; do
+            timeout 240 bash -c 'sudo apt-get update -qq && playwright install chromium --with-deps' && exit 0
+            echo "attempt $i failed, retrying in 20s"; sleep 20
+          done
+          echo "::warning::system deps install failed, falling back to browser-only install"
+          playwright install chromium
+
+      - name: Run portal + LinkedIn crawl in parallel
+        run: |
+          python crawl_jobs.py --force &
+          PORTAL_PID=$!
+          python crawl_linkedin.py --force &
+          LINKEDIN_PID=$!
+          wait $PORTAL_PID
+          PORTAL_EXIT=$?
+          wait $LINKEDIN_PID
+          exit $PORTAL_EXIT
+        continue-on-error: true
+
+      - name: Send hourly new-roles email
+        if: "!(github.event_name == 'workflow_dispatch' && github.event.inputs.daily == 'true')"
+        run: python notify.py
+        env:
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          SENDER_EMAIL: ${{ secrets.SENDER_EMAIL }}
+          NOTIFY_EMAIL: ${{ secrets.NOTIFY_EMAIL }}
+          NOTIFY_EMAIL_EXTRA: ${{ secrets.NOTIFY_EMAIL_EXTRA }}
+          CANDIDATE_PROFILE: ${{ secrets.CANDIDATE_PROFILE }}
+          DASHBOARD_URL: https://puneetjakhar.github.io/pm-radar-dashboard/
+
+      # Daily 24h summary at 20:30 Amsterdam time (DST-aware, see notify.py daily_if_due).
+      # Every run checks: the ~20:00 run waits until 20:30 and sends; if that run is missing,
+      # the next run that evening sends it. daily_sent.json stops a second send.
+      # Manual dispatch with daily=true sends immediately.
+      - name: Send daily 24h summary (20:30 Amsterdam time)
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ github.event.inputs.daily }}" = "true" ]; then
+            python notify.py --daily
+          else
+            python notify.py --daily-if-due
+          fi
+        env:
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          SENDER_EMAIL: ${{ secrets.SENDER_EMAIL }}
+          NOTIFY_EMAIL: ${{ secrets.NOTIFY_EMAIL }}
+          NOTIFY_EMAIL_EXTRA: ${{ secrets.NOTIFY_EMAIL_EXTRA }}
+          CANDIDATE_PROFILE: ${{ secrets.CANDIDATE_PROFILE }}
+          DASHBOARD_URL: https://puneetjakhar.github.io/pm-radar-dashboard/
+
+      - name: Rebuild dashboard with AI scores
+        run: python build_dashboard.py
+
+      - name: Strip PII from data files before commit
+        run: python strip_pii.py
+
+      - name: Commit updated data back to repo
+        run: |
+          git config user.email "github-actions@github.com"
+          git config user.name "GitHub Actions"
+          git add crawled_jobs.json linkedin_jobs.json job-search.html seen_jobs.json score_cache.json score_notes.json daily_sent.json autoapply.html || true
+          git diff --staged --quiet || git commit -m "chore: job data $(date -u +%Y-%m-%dT%H:%M)Z"
+          git pull --no-rebase -X ours --no-edit origin main
+          git push
+
+      - name: Deploy dashboard to public GitHub Pages repo
+        env:
+          GH_PAT: ${{ secrets.GH_PAT }}
+        run: |
+          git clone --depth 1 https://x-access-token:${GH_PAT}@github.com/puneetjakhar/pm-radar-dashboard.git _dashboard
+          cp job-search.html _dashboard/index.html
+          cp autoapply.html _dashboard/autoapply.html
+          cd _dashboard
+          git config user.email "github-actions@github.com"
+          git config user.name "GitHub Actions"
+          git add index.html autoapply.html
+          git diff --staged --quiet || git commit -m "Update dashboard $(date -u +%Y-%m-%dT%H:%M)Z"
+          git push
