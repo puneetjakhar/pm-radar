@@ -5903,5 +5903,15 @@
   "fit": "Matches domain, operations experience, and location.",
   "gap": "Product Specialist role may lack product ownership.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502155386": {
+  "fit": "Strong operational background relevant to industrial products",
+  "gap": "Physical goods product management, not software focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502185916": {
+  "fit": "Digital PM role in Amsterdam",
+  "gap": "No description; fashion/e-commerce domain",
+  "by": "gemini-3.5-flash"
  }
 }
