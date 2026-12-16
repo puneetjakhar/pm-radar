@@ -5883,5 +5883,25 @@
   "fit": "Matches 'Product Owner' and analytical data background.",
   "gap": "Lack of dedicated, long-term software product experience.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502115640": {
+  "fit": "MBA, analytical, domain experience",
+  "gap": "Insufficient senior product experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503217987": {
+  "fit": "Matches domain analytical depth and operational background.",
+  "gap": "Too senior, 'IT Lead' implies management scope.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=91fd5294451e3c2d": {
+  "fit": "Matches program management, stakeholder, and analytical skills.",
+  "gap": "Requires deep specialized CRO/experimentation expertise, Dutch language.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503228957": {
+  "fit": "Matches domain, operations experience, and location.",
+  "gap": "Product Specialist role may lack product ownership.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
