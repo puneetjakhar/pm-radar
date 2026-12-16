@@ -5828,5 +5828,10 @@
   "fit": "Great seniority level match post-MBA",
   "gap": "Real estate finance domain, missing job description",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4503203365": {
+  "fit": "Aligns with entry-level product management aspirations.",
+  "gap": "Lack of Dutch; focus on produce distribution.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
