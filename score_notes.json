@@ -6148,5 +6148,15 @@
   "fit": "Operations background aligns with deployment concepts",
   "gap": "Requires engineering/coding skills, language mismatch",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503465220": {
+  "fit": "Operations background and program management experience",
+  "gap": "Too senior; title requires extensive PM experience",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503464119": {
+  "fit": "Business analysis, not product",
+  "gap": "Not product management",
+  "by": "groq gpt-oss-120b"
  }
 }
