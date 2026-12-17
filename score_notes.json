@@ -5923,5 +5923,10 @@
   "fit": "Matches program management and stakeholder coordination skills.",
   "gap": "Too senior, insurance domain is not tech.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502319322": {
+  "fit": "Consulting and stakeholder management skills.",
+  "gap": "Requires engineering depth and senior technical experience.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
