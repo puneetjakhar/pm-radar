@@ -5993,5 +5993,145 @@
   "fit": "Matches Product Owner scope and experience level.",
   "gap": "No job description to confirm technical requirements.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499240294": {
+  "fit": "Domain mismatch, limited Dutch",
+  "gap": "Fluent Dutch required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4501487452": {
+  "fit": "Matches Product Owner scope and operations background.",
+  "gap": "Lack of specific logistics domain experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503071060": {
+  "fit": "Matches her interest in operations and product.",
+  "gap": "Likely focuses on internal tools, not growth.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495284227": {
+  "fit": "MBA, ops, domain relevance",
+  "gap": "lacks senior PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4501196243": {
+  "fit": "Operations background matches energy/utility domain.",
+  "gap": "Dutch language requirement and hardware-focused scope.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4501808609": {
+  "fit": "Physical product operations aligns with past experience.",
+  "gap": "Likely non-tech/physical focus, not digital PM.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4501170644": {
+  "fit": "Domain mismatch, limited Dutch",
+  "gap": "Low Dutch, no insurance experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503087017": {
+  "fit": "Standard entry path for product career.",
+  "gap": "Possible language barrier; domain shift required.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502108164": {
+  "fit": "Product Owner matches candidate's target career path.",
+  "gap": "No job description to assess specific requirements.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4501470007": {
+  "fit": "Strong operations and business process background.",
+  "gap": "ERP implementation role, not core product management.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4473976319": {
+  "fit": "Mobility domain, analytical, MBA",
+  "gap": "Limited PO experience, Dutch fluency",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502788605": {
+  "fit": "Product Owner role aligns with experience level.",
+  "gap": "Requires fluent Dutch for public sector roles.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503068265": {
+  "fit": "Matches analytical background and PO role potential.",
+  "gap": "Likely requires Dutch fluency and data migration experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4501946079": {
+  "fit": "Mobility domain, analytical background",
+  "gap": "Limited product ownership experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4501354242": {
+  "fit": "Product Owner title fits career aspirations.",
+  "gap": "Requires fluency in Dutch language.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4501347421": {
+  "fit": "Entry to mid-level product owner role.",
+  "gap": "Likely requires Dutch, government sector specific.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498785656": {
+  "fit": "limited domain alignment",
+  "gap": "Dutch fluency required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498524633": {
+  "fit": "Product Owner role aligns with career pivot.",
+  "gap": "Too senior; industry mismatch with childcare operations.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498135852": {
+  "fit": "Relevant Product Owner role, matches MBA skill.",
+  "gap": "Requires Dutch language fluency; government role.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500045036": {
+  "fit": "MBA, analytical, domain relevance",
+  "gap": "Limited product management experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4501195295": {
+  "fit": "Program management aligns with previous operations background",
+  "gap": "Title implies seniority exceeding her PM experience",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4474614049": {
+  "fit": "Operations background matches industrial/technical product nature.",
+  "gap": "Lack of direct software PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503422020": {
+  "fit": "Matches technical background, implies customer-facing work.",
+  "gap": "Likely requires production coding skills; not PM.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4492903175": {
+  "fit": "domain mismatch, language barrier",
+  "gap": "limited Dutch, no insurance experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498532169": {
+  "fit": "Matches 'Product Owner' target role and domain.",
+  "gap": "Academic environment differs from commercial tech product.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4490284272": {
+  "fit": "Strong analytical background matches BA responsibilities",
+  "gap": "Likely consulting-focused, not product management",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4483585171": {
+  "fit": "Domain energy/mobility, MBA, analytical",
+  "gap": "Limited product experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4483230688": {
+  "fit": "Operations/energy background aligns with billing product",
+  "gap": "Requires deeper domain knowledge of billing systems",
+  "by": "gemini-3.1-flash-lite"
  }
 }
