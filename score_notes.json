@@ -6383,5 +6383,35 @@
   "fit": "strong analytical, MBA background",
   "gap": "limited PM ownership experience",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502456465": {
+  "fit": "Domain match, MBA, analytical",
+  "gap": "Limited Dutch, no PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010357084216": {
+  "fit": "Matches Product Owner role for technical products.",
+  "gap": "Government sector requires fluent Dutch; limited experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010357263282": {
+  "fit": "Transferable operations and analytical background.",
+  "gap": "Oracle ERP focus lacks transferable product skills.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010334217348": {
+  "fit": "some product leadership, tech background",
+  "gap": "lacks domain, limited PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010357297154": {
+  "fit": "Junior title, aligns with entry-level career transition.",
+  "gap": "Dutch language required; role is physical construction/sustainability.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010355964699": {
+  "fit": "Strong analytical background and mobility domain experience.",
+  "gap": "Lack of direct product experience for seniority.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
