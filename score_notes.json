@@ -6428,5 +6428,20 @@
   "fit": "Wolters Kluwer is a strong Dutch employer.",
   "gap": "Job seniority significantly exceeds candidate's experience level.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=5b2887c2547a1dee": {
+  "fit": "High operational complexity and analytical domain match.",
+  "gap": "Role is more business/process than pure product.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503798405": {
+  "fit": "industrial domain, analytical background",
+  "gap": "insufficient Dutch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4493987949": {
+  "fit": "Technical role in the Netherlands",
+  "gap": "Candidate cannot code; title implies engineering",
+  "by": "gemini-3.1-flash-lite"
  }
 }
