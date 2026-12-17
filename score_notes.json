@@ -5913,5 +5913,10 @@
   "fit": "Digital PM role in Amsterdam",
   "gap": "No description; fashion/e-commerce domain",
   "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=e34d1134818fb4c9": {
+  "fit": "Operations background and MBA strategy skills.",
+  "gap": "Too senior, marketing-focused, not software product management.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
