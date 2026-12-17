@@ -5918,5 +5918,10 @@
   "fit": "Operations background and MBA strategy skills.",
   "gap": "Too senior, marketing-focused, not software product management.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502171315": {
+  "fit": "Matches program management and stakeholder coordination skills.",
+  "gap": "Too senior, insurance domain is not tech.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
