@@ -6358,5 +6358,30 @@
   "fit": "Strong energy domain match; analytical engineering background.",
   "gap": "Language barrier; requires professional Dutch proficiency.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502371007": {
+  "fit": "MBA, analytical background, leadership experience",
+  "gap": "Dutch fluency required, decor domain",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=10896be9d58ce7f3": {
+  "fit": "Domain knowledge in heavy industry/operations.",
+  "gap": "Requires specific Oracle Fusion ERP implementation expertise.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503753201": {
+  "fit": "Matches her analytical, operational, and MBA background.",
+  "gap": "Lack of specific digital product experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503713557": {
+  "fit": "Strong operational background fits e-commerce product",
+  "gap": "Lack of direct software PM experience",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503757525": {
+  "fit": "strong analytical, MBA background",
+  "gap": "limited PM ownership experience",
+  "by": "groq gpt-oss-120b"
  }
 }
