@@ -6238,5 +6238,45 @@
   "fit": "Analytical role, fits general career transition",
   "gap": "Marketing focused, not a product management role",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010356968956": {
+  "fit": "Industrial domain, analytical background",
+  "gap": "Limited Dutch, no pump experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010354733013": {
+  "fit": "Matches desired role, location, and career pivot.",
+  "gap": "Lack of full-time PM experience and job description.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010354465874": {
+  "fit": "Domain complexity matches her operations background.",
+  "gap": "Requires fluency in Dutch/government regulations.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502006346": {
+  "fit": "Entry-level PM, MBA, analytical background",
+  "gap": "Payments domain, limited Dutch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010351947700": {
+  "fit": "Strong domain potential in mobility and payments",
+  "gap": "Too senior; requires Dutch language proficiency",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010354179986": {
+  "fit": "Operations background matches industry-heavy product roles.",
+  "gap": "Not a tech PM role; agricultural product.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010352458408": {
+  "fit": "Operational background aligns with industrial program management.",
+  "gap": "Not a software product management role.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010332412570": {
+  "fit": "Matches pivot-to-PM path and MBA profile.",
+  "gap": "Likely requires Dutch, niche pharmaceutical domain.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
