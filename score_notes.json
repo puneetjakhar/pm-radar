@@ -5928,5 +5928,70 @@
   "fit": "Consulting and stakeholder management skills.",
   "gap": "Requires engineering depth and senior technical experience.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010353905423": {
+  "fit": "energy domain, MBA",
+  "gap": "no proven PM track",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010355088906": {
+  "fit": "Matches desired role and location perfectly",
+  "gap": "No description makes seniority assessment uncertain",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010350535567": {
+  "fit": "Matches program management and analytical skills.",
+  "gap": "Retail-focused; non-technical, not a core PM role.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010355095466": {
+  "fit": "Domain & MBA align",
+  "gap": "Limited PM experience, no Dutch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010355925300": {
+  "fit": "Good domain match with industrial tech product.",
+  "gap": "Specialist titles can be non-strategic operational roles.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010340586424": {
+  "fit": "Matches program/operations leadership, analytical background.",
+  "gap": "Lacks required seniority and specific software experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010354067624": {
+  "fit": "Customer-facing role, utilizes technical background",
+  "gap": "Requires coding skills and engineering implementation",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010354067630": {
+  "fit": "Domain edge: security, technical",
+  "gap": "No coding experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010354067633": {
+  "fit": "Technical background and professional services aptitude",
+  "gap": "Requires coding, Hebrew language, and specific domain",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010349928613": {
+  "fit": "Regulatory reporting, finance domain",
+  "gap": "Limited product, no regulatory experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010355637251": {
+  "fit": "Matches Product Owner interest and engineering background",
+  "gap": "Requires deep hands-on electronics engineering expertise",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010333244481": {
+  "fit": "Matches analytical background and operational focus.",
+  "gap": "Role is BA/Regulatory, not core Product Management.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010330859746": {
+  "fit": "Matches Product Owner scope and experience level.",
+  "gap": "No job description to confirm technical requirements.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
