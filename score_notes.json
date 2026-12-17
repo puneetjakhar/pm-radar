@@ -6163,5 +6163,10 @@
   "fit": "Operational experience overlaps with product operations",
   "gap": "Non-tech product, location remote from Rotterdam",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503475039": {
+  "fit": "Product Owner role close to Rotterdam",
+  "gap": "Title in Dutch implies Dutch language requirement",
+  "by": "gemini-3.5-flash"
  }
 }
