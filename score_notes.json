@@ -6278,5 +6278,35 @@
   "fit": "Matches pivot-to-PM path and MBA profile.",
   "gap": "Likely requires Dutch, niche pharmaceutical domain.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4501459733": {
+  "fit": "Mobility domain, analytical background",
+  "gap": "Lacks senior PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=843494cc3b5c91f4": {
+  "fit": "Matches operational, stakeholder-heavy, and analytical product needs.",
+  "gap": "Requires fluent Dutch; governmental/healthcare domain complexity.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502419989": {
+  "fit": "energy domain relevance",
+  "gap": "not product management",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502446028": {
+  "fit": "analytical background, eCommerce relevance",
+  "gap": "not a product management role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502417398": {
+  "fit": "MBA, analytical, mobility domain",
+  "gap": "No Dutch, limited PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=cf2c277558effb58": {
+  "fit": "Energy domain, analytical background",
+  "gap": "Lacks Dutch, sales experience",
+  "by": "groq gpt-oss-120b"
  }
 }
