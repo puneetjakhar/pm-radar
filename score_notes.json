@@ -6158,5 +6158,10 @@
   "fit": "Business analysis, not product",
   "gap": "Not product management",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502355558": {
+  "fit": "Operational experience overlaps with product operations",
+  "gap": "Non-tech product, location remote from Rotterdam",
+  "by": "gemini-3.1-flash-lite"
  }
 }
