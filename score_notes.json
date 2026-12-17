@@ -6228,5 +6228,15 @@
   "fit": "Operations-heavy role matches her industrial background.",
   "gap": "Lack of 3+ years formal PO experience.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503700122": {
+  "fit": "Growth skills are adjacent to product management",
+  "gap": "Marketing focused, not a product management role",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503482814": {
+  "fit": "Analytical role, fits general career transition",
+  "gap": "Marketing focused, not a product management role",
+  "by": "gemini-3.1-flash-lite"
  }
 }
