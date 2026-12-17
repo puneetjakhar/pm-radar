@@ -6198,5 +6198,35 @@
   "fit": "Strong analytics, strategy, and GTM experience.",
   "gap": "Not a core product management role.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503465345": {
+  "fit": "Mobility domain, analytical background",
+  "gap": "No Dutch fluency",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502407589": {
+  "fit": "Fits junior/MBA-level career entry and product focus.",
+  "gap": "No description; risk of non-tech role.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502394239": {
+  "fit": "Matches 'Product Specialist' career path preference.",
+  "gap": "Non-technical product role; low domain alignment.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502424219": {
+  "fit": "MBA, analytical, domain relevant",
+  "gap": "No Dutch fluency",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503495564": {
+  "fit": "Relevant 'Productmanager' title and software domain.",
+  "gap": "Requires Dutch language and specific accounting domain.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=87a67f504ce5e4b2": {
+  "fit": "Operations-heavy role matches her industrial background.",
+  "gap": "Lack of 3+ years formal PO experience.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
