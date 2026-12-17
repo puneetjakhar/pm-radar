@@ -6308,5 +6308,35 @@
   "fit": "Energy domain, analytical background",
   "gap": "Lacks Dutch, sales experience",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502006511": {
+  "fit": "entry-level PM, relevant domain experience",
+  "gap": "lack of full PM track record",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503735563": {
+  "fit": "Strong domain expertise in operations-heavy systems.",
+  "gap": "Likely enterprise implementation role, not product management.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502007951": {
+  "fit": "Matches PM role, relevant operational/apps focus.",
+  "gap": "Lack of proven full-time PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503727893": {
+  "fit": "MBA, analytical, mobility domain",
+  "gap": "Limited product experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503751108": {
+  "fit": "Fits entry-to-mid PM career pivot goals.",
+  "gap": "Language barrier; potential mismatch in industry/seniority.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502402038": {
+  "fit": "SaaS product role fits her target domain.",
+  "gap": "Dutch language requirement likely, unlisted description.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
