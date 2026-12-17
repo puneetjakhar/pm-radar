@@ -6338,5 +6338,25 @@
   "fit": "SaaS product role fits her target domain.",
   "gap": "Dutch language requirement likely, unlisted description.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503748593": {
+  "fit": "some product background",
+  "gap": "lacks medical device experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503751060": {
+  "fit": "Matches analytical background and mobility domain interest.",
+  "gap": "Level 2 usually requires specific product experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4491159201": {
+  "fit": "Operates in the Netherlands, includes 'Product' title.",
+  "gap": "Sales role, not a tech PM role.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=415dc6ef315ab6f6": {
+  "fit": "Strong energy domain match; analytical engineering background.",
+  "gap": "Language barrier; requires professional Dutch proficiency.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
