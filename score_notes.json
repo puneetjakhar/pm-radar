@@ -6143,5 +6143,10 @@
   "fit": "Matches technical background and potential domain adaptability.",
   "gap": "Lacks proven full-time PM track record.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502332256": {
+  "fit": "Operations background aligns with deployment concepts",
+  "gap": "Requires engineering/coding skills, language mismatch",
+  "by": "gemini-3.1-flash-lite"
  }
 }
