@@ -6413,5 +6413,20 @@
   "fit": "Strong analytical background and mobility domain experience.",
   "gap": "Lack of direct product experience for seniority.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=8fb665f44ba73e6e": {
+  "fit": "analytical, ops background",
+  "gap": "limited Dutch, no banking product",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=14fcab97670775f1": {
+  "fit": "Matches operational/industrial background and junior scope.",
+  "gap": "Requires Dutch fluency and construction-sector specific knowledge.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4480716429": {
+  "fit": "Wolters Kluwer is a strong Dutch employer.",
+  "gap": "Job seniority significantly exceeds candidate's experience level.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
