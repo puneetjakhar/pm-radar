@@ -6168,5 +6168,35 @@
   "fit": "Product Owner role close to Rotterdam",
   "gap": "Title in Dutch implies Dutch language requirement",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4502387228": {
+  "fit": "Energy domain, analytical background",
+  "gap": "Limited PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502391946": {
+  "fit": "Matches 'product' label and local market.",
+  "gap": "Retail/physical goods, not a tech PM role.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502385488": {
+  "fit": "Operations background matches installation technology domain",
+  "gap": "Dutch language required, title suggests physical product",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502407671": {
+  "fit": "Energy/Industrial domain aligns with candidate background.",
+  "gap": "Lack of full-time PM experience and language.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502360664": {
+  "fit": "MBA analytical, energy/mobility domain",
+  "gap": "insufficient product experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://careers.justeattakeaway.com/global/en/job/R_054038/GTM-Manager-Consumer-Pricing": {
+  "fit": "Strong analytics, strategy, and GTM experience.",
+  "gap": "Not a core product management role.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
