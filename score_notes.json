@@ -6133,5 +6133,15 @@
   "fit": "Operations/energy background aligns with billing product",
   "gap": "Requires deeper domain knowledge of billing systems",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502329463": {
+  "fit": "technical program management",
+  "gap": "lacks ML product experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503411851": {
+  "fit": "Matches technical background and potential domain adaptability.",
+  "gap": "Lacks proven full-time PM track record.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
