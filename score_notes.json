@@ -6678,5 +6678,10 @@
   "fit": "Strong industrial engineering domain match, aligns well.",
   "gap": "Requires MEP domain expertise she may lack.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503310388": {
+  "fit": "Strong transferable skills, relevant location.",
+  "gap": "No description implies unknown technical requirements.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
