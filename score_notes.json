@@ -6493,5 +6493,15 @@
   "fit": "Strong operational background and banking-adjacent potential.",
   "gap": "Requires experienced product delivery, lacks depth.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503953251": {
+  "fit": "Candidate has strong analytical and domain background.",
+  "gap": "Insufficient years of dedicated PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503943707": {
+  "fit": "Strong energy-tech domain match and location",
+  "gap": "Requires senior PM experience candidate lacks",
+  "by": "gemini-3.5-flash"
  }
 }
