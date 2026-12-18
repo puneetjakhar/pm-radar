@@ -6513,5 +6513,10 @@
   "fit": "Good role match for post-MBA in Netherlands",
   "gap": "No description to verify seniority or requirements",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4503974160": {
+  "fit": "Matches technical/customer-facing operational background.",
+  "gap": "Requires engineering skills she does not possess.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
