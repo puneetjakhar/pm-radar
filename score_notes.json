@@ -6518,5 +6518,15 @@
   "fit": "Matches technical/customer-facing operational background.",
   "gap": "Requires engineering skills she does not possess.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://jobs.picnic.app/en/jobs/engineering/product-analyst-supply-chain/amsterdam/north-holland/netherlands": {
+  "fit": "Strong match for supply chain/operations domain background.",
+  "gap": "Product Analyst is distinct from pure PM.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://jobs.picnic.app/en/jobs/engineering/product-analyst-consumer-app/amsterdam/north-holland/netherlands": {
+  "fit": "Strong analytical, domain relevance",
+  "gap": "Limited full-time PM experience",
+  "by": "groq gpt-oss-120b"
  }
 }

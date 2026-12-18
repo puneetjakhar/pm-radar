@@ -384,11 +384,23 @@
     "notes": "Dept: Product. Via Greenhouse board."
   },
   {
+    "company": "Just Eat Takeaway.com",
+    "job_title": "GTM Manager - Consumer Pricing",
+    "location": "Netherlands",
+    "careers_url": "https://careers.justeattakeaway.com/global/en/the-netherlands",
+    "job_url": "https://careers.justeattakeaway.com/global/en/job/R_054038/GTM-Manager-Consumer-Pricing",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "description": "",
+    "notes": "Via DOM link heuristic (Playwright)."
+  },
+  {
     "company": "Picnic Technologies B.V.",
-    "job_title": "Product Owner Consumer App",
+    "job_title": "Product Analyst Consumer App",
     "location": "Amsterdam, Netherlands",
     "careers_url": "https://jobs.picnic.app/en/jobs",
-    "job_url": "https://jobs.picnic.app/en/jobs/engineering/product-owner-consumer-app/amsterdam/north-holland/netherlands",
+    "job_url": "https://jobs.picnic.app/en/jobs/engineering/product-analyst-consumer-app/amsterdam/north-holland/netherlands",
     "visa_support": null,
     "relocation_support": null,
     "date_posted": null,
@@ -397,10 +409,10 @@
   },
   {
     "company": "Picnic Technologies B.V.",
-    "job_title": "Product Owner Supply Chain",
+    "job_title": "Product Analyst Supply Chain",
     "location": "Amsterdam, Netherlands",
     "careers_url": "https://jobs.picnic.app/en/jobs",
-    "job_url": "https://jobs.picnic.app/en/jobs/engineering/product-owner-supply-chain/amsterdam/north-holland/netherlands",
+    "job_url": "https://jobs.picnic.app/en/jobs/engineering/product-analyst-supply-chain/amsterdam/north-holland/netherlands",
     "visa_support": null,
     "relocation_support": null,
     "date_posted": null,
@@ -514,6 +526,28 @@
     "date_posted": null,
     "description": "",
     "notes": "Via DOM link heuristic (Playwright)."
+  },
+  {
+    "company": "NVIDIA Netherlands B.V.",
+    "job_title": "Senior Forward Deployed Engineer, Post-Training",
+    "location": "3 Locations",
+    "careers_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
+    "job_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Netherlands-Remote/Senior-Solutions-Architect--FDE_JR2031044-1",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API."
+  },
+  {
+    "company": "Zendesk Netherlands B.V.",
+    "job_title": "Senior Sales Product Specialist",
+    "location": "7 Locations",
+    "careers_url": "https://zendesk.wd1.myworkdayjobs.com/zendesk",
+    "job_url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Remote-United-Kingdom/Senior-Sales-Product-Specialist_R35901",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API."
   },
   {
     "company": "HelloFresh Netherlands B.V.",
