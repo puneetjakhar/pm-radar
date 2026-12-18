@@ -6543,5 +6543,25 @@
   "fit": "Strategic product ownership and strong analytical base.",
   "gap": "Requires hands-on shipping with AI coding agents.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502924840": {
+  "fit": "Analytical background, MBA",
+  "gap": "Lacks fintech, Dutch fluency",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502940087": {
+  "fit": "Matches operational/process improvement background perfectly.",
+  "gap": "Limited experience in fintech/banking specific domain.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502523690": {
+  "fit": "Matches GTM/Product strategy and MBA background.",
+  "gap": "Lack of proven full-time PM software track-record.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504104107": {
+  "fit": "PO role fits candidate's target career trajectory.",
+  "gap": "No domain edge; potential Dutch language requirement.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
