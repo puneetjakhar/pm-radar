@@ -6528,5 +6528,20 @@
   "fit": "Strong analytical, domain relevance",
   "gap": "Limited full-time PM experience",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502925363": {
+  "fit": "Mobility/maps domain",
+  "gap": "Limited full‑time PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503978079": {
+  "fit": "Relevant domain (mobile) and product owner title.",
+  "gap": "Candidate lacks required senior PM/PO years.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.mews.com/en/careers/jobs/5084206101?gh_jid=5084206101": {
+  "fit": "Strategic product ownership and strong analytical base.",
+  "gap": "Requires hands-on shipping with AI coding agents.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
