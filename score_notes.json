@@ -6443,5 +6443,10 @@
   "fit": "Technical role in the Netherlands",
   "gap": "Candidate cannot code; title implies engineering",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503710430": {
+  "fit": "Operations background is relevant for deployment roles",
+  "gap": "Requires coding skills and engineering expertise",
+  "by": "gemini-3.1-flash-lite"
  }
 }
