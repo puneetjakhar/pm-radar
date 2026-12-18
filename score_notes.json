@@ -6638,5 +6638,25 @@
   "fit": "Strong operational background fits Mews' hospitality domain.",
   "gap": "Lacks required hands-on coding and prototyping skills.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502961329": {
+  "fit": "Mobility domain, analytical background",
+  "gap": "Limited product experience, Dutch language",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502538867": {
+  "fit": "GTM aligns with MBA and strategy experience.",
+  "gap": "Not a dedicated Product Management role.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502968110": {
+  "fit": "PO aligns well with candidate transition path",
+  "gap": "Lack of full-time PM experience",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504137534": {
+  "fit": "Domain matches industrial/tech operations",
+  "gap": "Candidate lacks required senior product management experience",
+  "by": "gemini-3.1-flash-lite"
  }
 }
