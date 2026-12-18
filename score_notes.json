@@ -6488,5 +6488,10 @@
   "fit": "Strong strategic background, MBA analytical skills.",
   "gap": "Role is not product management.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=eefbb2fc22ff4d1a": {
+  "fit": "Strong operational background and banking-adjacent potential.",
+  "gap": "Requires experienced product delivery, lacks depth.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
