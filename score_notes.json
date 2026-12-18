@@ -6593,5 +6593,20 @@
   "fit": "Product Owner title open to post-MBA candidates.",
   "gap": "Likely internal ERP/Dutch-centric system with Dutch language requirement.",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4504129020": {
+  "fit": "Entry-level product owner, domain relevant",
+  "gap": "Limited Dutch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=3a43701e9c6ecfa5": {
+  "fit": "Domain alignment in energy transition, strategy focus.",
+  "gap": "Too senior, requires Dutch fluency, policy-heavy.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502953336": {
+  "fit": "Good domain match in Netherlands tech company",
+  "gap": "No description to verify required PM experience",
+  "by": "gemini-3.5-flash"
  }
 }
