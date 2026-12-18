@@ -6578,5 +6578,20 @@
   "fit": "Matches energy domain and technical/operations background",
   "gap": "No description; potential Dutch language requirement",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010358152592": {
+  "fit": "Alliander domain fits energy background perfectly.",
+  "gap": "Dutch language likely required for utility sector.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010351935210": {
+  "fit": "Post-MBA PM candidate in the Netherlands",
+  "gap": "No description; potential non-digital security service focus",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010340057795": {
+  "fit": "Product Owner title open to post-MBA candidates.",
+  "gap": "Likely internal ERP/Dutch-centric system with Dutch language requirement.",
+  "by": "gemini-3.5-flash"
  }
 }
