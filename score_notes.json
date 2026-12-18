@@ -6503,5 +6503,15 @@
   "fit": "Strong energy-tech domain match and location",
   "gap": "Requires senior PM experience candidate lacks",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4502311162": {
+  "fit": "Relevant domain (industrial/hardware) and location match.",
+  "gap": "Title is senior; role is marketing, not tech.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502054757": {
+  "fit": "Good role match for post-MBA in Netherlands",
+  "gap": "No description to verify seniority or requirements",
+  "by": "gemini-3.5-flash"
  }
 }
