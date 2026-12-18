@@ -6468,5 +6468,10 @@
   "fit": "Commerce domain fits analytical and MBA profile",
   "gap": "Title implies specific digital experience she lacks",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503774801": {
+  "fit": "Product Owner role aligns with transition goal.",
+  "gap": "Seniority mismatch; 'Overheid' usually requires fluent Dutch.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
