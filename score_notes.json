@@ -6608,5 +6608,35 @@
   "fit": "Good domain match in Netherlands tech company",
   "gap": "No description to verify required PM experience",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4502956542": {
+  "fit": "some domain relevance",
+  "gap": "limited Dutch, no proven PM track",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502542745": {
+  "fit": "Matches profile and desired entry-level scope",
+  "gap": "Ambiguous role scope due to missing description",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504123843": {
+  "fit": "Tech-focused, leverages analytical and strategy background",
+  "gap": "Lack of deep technical/Treasury domain experience",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504108938": {
+  "fit": "Product Owner role aligns with experience level",
+  "gap": "Too senior, 'Sr' requires proven PM tenure",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=b6feadc1f08c6928": {
+  "fit": "process/analysis experience, stakeholder management",
+  "gap": "no direct BA or pharma domain",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=a4c68a68855c9fbf": {
+  "fit": "Strong operational background fits Mews' hospitality domain.",
+  "gap": "Lacks required hands-on coding and prototyping skills.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
