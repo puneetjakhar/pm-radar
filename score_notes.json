@@ -6448,5 +6448,25 @@
   "fit": "Operations background is relevant for deployment roles",
   "gap": "Requires coding skills and engineering expertise",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502034797": {
+  "fit": "entry-level product role",
+  "gap": "limited Dutch, no full PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502046347": {
+  "fit": "Product management scope in a consumer brand",
+  "gap": "Title requires seniority she does not possess",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503728691": {
+  "fit": "Technical, analytical, big tech environment.",
+  "gap": "ITSM/ServiceNow focus is not core product management.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502043516": {
+  "fit": "Commerce domain fits analytical and MBA profile",
+  "gap": "Title implies specific digital experience she lacks",
+  "by": "gemini-3.1-flash-lite"
  }
 }
