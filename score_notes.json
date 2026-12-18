@@ -6473,5 +6473,20 @@
   "fit": "Product Owner role aligns with transition goal.",
   "gap": "Seniority mismatch; 'Overheid' usually requires fluent Dutch.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010357605974": {
+  "fit": "Finance product, MBA, analytical background",
+  "gap": "Limited Dutch, no fintech experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010357448115": {
+  "fit": "Matches analytical background and operational PM exposure.",
+  "gap": "Level 2 title implies established product experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010349431294": {
+  "fit": "Strong strategic background, MBA analytical skills.",
+  "gap": "Role is not product management.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
