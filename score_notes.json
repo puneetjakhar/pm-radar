@@ -6668,5 +6668,15 @@
   "fit": "Analytical background matches BA role well",
   "gap": "Pure Business Analyst, not Product Management",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4465911519": {
+  "fit": "Matches operational, cross-functional, and stakeholder management skills.",
+  "gap": "Not a product role; lacks software focus.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=6a246ca5e2c5f342": {
+  "fit": "Strong industrial engineering domain match, aligns well.",
+  "gap": "Requires MEP domain expertise she may lack.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
