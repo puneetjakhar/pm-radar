@@ -6563,5 +6563,20 @@
   "fit": "PO role fits candidate's target career trajectory.",
   "gap": "No domain edge; potential Dutch language requirement.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://werkenbijhetkadaster.nl/vacatures/ervaren-product-owner-rechtszekerheid-1357894/": {
+  "fit": "Domain relevance, MBA background",
+  "gap": "Limited product experience, language",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502943198": {
+  "fit": "Strong match for pivot to product ownership.",
+  "gap": "Lack of specific AFAS/Clearinghouse domain knowledge.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504104652": {
+  "fit": "Matches energy domain and technical/operations background",
+  "gap": "No description; potential Dutch language requirement",
+  "by": "gemini-3.1-flash-lite"
  }
 }
