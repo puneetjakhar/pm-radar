@@ -6753,5 +6753,20 @@
   "fit": "Matches functional title and industrial context",
   "gap": "Likely physical goods role, not software product",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010336721836": {
+  "fit": "analytical background, MBA",
+  "gap": "not product management",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010358225819": {
+  "fit": "Operations background aligns with business analyst function.",
+  "gap": "Role is not product management.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504339725": {
+  "fit": "Matches desired role and geographic location",
+  "gap": "Lack of clear JD makes assessment uncertain",
+  "by": "gemini-3.1-flash-lite"
  }
 }
