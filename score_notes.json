@@ -6713,5 +6713,10 @@
   "fit": "Professional project and operations management experience.",
   "gap": "Role is FMCG product management, not software.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=7a7048cddf791313": {
+  "fit": "Matches operational/engineering background.",
+  "gap": "Not a software product role; requires specific construction experience.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
