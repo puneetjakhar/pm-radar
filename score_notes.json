@@ -6738,5 +6738,10 @@
   "fit": "Energy domain and data focus match well.",
   "gap": "Requires more proven product management experience.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=db26dfee1889be22": {
+  "fit": "Government domain, operations-heavy background, stakeholder management skills.",
+  "gap": "Requires fluent Dutch, deep domain knowledge, seniority.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
