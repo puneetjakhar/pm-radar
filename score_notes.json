@@ -6688,5 +6688,20 @@
   "fit": "Matches domain expertise in logistics and operations.",
   "gap": "Likely implies commercial/regional management, not digital product.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010350248079": {
+  "fit": "technical, not product",
+  "gap": "no coding, senior level",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010355055708": {
+  "fit": "Strong domain match with Oil and Gas.",
+  "gap": "Candidate lacks required senior PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010354306867": {
+  "fit": "Consulting environment values MBA pedigree",
+  "gap": "Requires deep AI technical coding skills",
+  "by": "gemini-3.1-flash-lite"
  }
 }
