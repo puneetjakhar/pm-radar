@@ -6733,5 +6733,10 @@
   "fit": "Product owner role aligns with career pivot.",
   "gap": "Language barrier and lack of Dutch fluency.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010357139425": {
+  "fit": "Energy domain and data focus match well.",
+  "gap": "Requires more proven product management experience.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
