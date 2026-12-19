@@ -6793,5 +6793,10 @@
   "fit": "Product Owner role in relevant tech domain",
   "gap": "Dutch title implies fluent Dutch requirement",
   "by": "gemini-3.5-flash"
+ },
+ "https://stedin.wd3.myworkdayjobs.com/WerkenbijStedin/job/Rotterdam/Data-Product-Manager_JR18049-1": {
+  "fit": "Domain fit, location, and quantitative background.",
+  "gap": "Language barrier, lack of direct PM experience.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
