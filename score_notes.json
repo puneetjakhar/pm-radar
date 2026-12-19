@@ -6718,5 +6718,20 @@
   "fit": "Matches operational/engineering background.",
   "gap": "Not a software product role; requires specific construction experience.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504307666": {
+  "fit": "Tech platform, analytical background",
+  "gap": "Lacks fluent Dutch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504109272": {
+  "fit": "Relevant growth and strategy skillset.",
+  "gap": "Title implies experience beyond entry-level PM.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504312476": {
+  "fit": "Product owner role aligns with career pivot.",
+  "gap": "Language barrier and lack of Dutch fluency.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
