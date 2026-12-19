@@ -6683,5 +6683,10 @@
   "fit": "Strong transferable skills, relevant location.",
   "gap": "No description implies unknown technical requirements.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496127629": {
+  "fit": "Matches domain expertise in logistics and operations.",
+  "gap": "Likely implies commercial/regional management, not digital product.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
