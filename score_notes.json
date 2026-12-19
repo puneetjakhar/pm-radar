@@ -6703,5 +6703,10 @@
   "fit": "Consulting environment values MBA pedigree",
   "gap": "Requires deep AI technical coding skills",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502948801": {
+  "fit": "Product owner title fits career transition goal.",
+  "gap": "Requires senior experience she does not possess.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
