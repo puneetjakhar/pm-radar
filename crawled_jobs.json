@@ -204,44 +204,22 @@
     "notes": "Via Ashby API."
   },
   {
-    "company": "Wolters Kluwer N.V.",
-    "job_title": "Senior Product Manager - Identity & Access Management (IAM)",
-    "location": "NLD - Alphen Aan Den Rijn",
-    "careers_url": "https://wk.wd3.myworkdayjobs.com/External",
-    "job_url": "https://wk.wd3.myworkdayjobs.com/External/job/NLD---Alphen-Aan-Den-Rijn/Senior-Product-Manager---Identity---Access-Management--IAM-_R0061114",
+    "company": "ING Bank N.V.",
+    "job_title": "Senior Product Manager ING Wonen",
+    "location": "HBP (Amsterdam - Haarlerbergpark)",
+    "careers_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN",
+    "job_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN/job/HBP-Amsterdam---Haarlerbergpark/Senior-Product-Manager-ING-Wonen_REQ-10124287-1",
     "visa_support": null,
     "relocation_support": null,
     "date_posted": null,
     "notes": "Via Workday API."
   },
   {
-    "company": "Wolters Kluwer N.V.",
-    "job_title": "Lead Product Manager for PHA",
-    "location": "NLD - Alphen Aan Den Rijn",
-    "careers_url": "https://wk.wd3.myworkdayjobs.com/External",
-    "job_url": "https://wk.wd3.myworkdayjobs.com/External/job/NLD---Alphen-Aan-Den-Rijn/Lead-Product-Manager-for-PHA_R0060713-2",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API."
-  },
-  {
-    "company": "Wolters Kluwer N.V.",
-    "job_title": "Senior Product Manager, Data Platform",
-    "location": "2 Locations",
-    "careers_url": "https://wk.wd3.myworkdayjobs.com/External",
-    "job_url": "https://wk.wd3.myworkdayjobs.com/External/job/NLD---Alphen-Aan-Den-Rijn/Senior-Product-Manager--Data-Platform_R0059110",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API."
-  },
-  {
-    "company": "Stedin Groep N.V.",
-    "job_title": "Data Product Manager",
-    "location": "Rotterdam",
-    "careers_url": "https://stedin.wd3.myworkdayjobs.com/WerkenbijStedin",
-    "job_url": "https://stedin.wd3.myworkdayjobs.com/WerkenbijStedin/job/Rotterdam/Data-Product-Manager_JR18049-1",
+    "company": "Philips Electronics Nederland B.V.",
+    "job_title": "Revenue Growth Manager -Consumer Store Western Europe",
+    "location": "Amsterdam",
+    "careers_url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers",
+    "job_url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Amsterdam/Revenue-Growth-Manager--Consumer-Store-Western-Europe_596278-1",
     "visa_support": null,
     "relocation_support": null,
     "date_posted": null,
@@ -392,18 +370,6 @@
     "notes": "Dept: Product. Via Greenhouse board."
   },
   {
-    "company": "Just Eat Takeaway.com",
-    "job_title": "GTM Manager - Consumer Pricing",
-    "location": "Netherlands",
-    "careers_url": "https://careers.justeattakeaway.com/global/en/the-netherlands",
-    "job_url": "https://careers.justeattakeaway.com/global/en/job/R_054038/GTM-Manager-Consumer-Pricing",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "description": "",
-    "notes": "Via DOM link heuristic (Playwright)."
-  },
-  {
     "company": "Picnic Technologies B.V.",
     "job_title": "Product Analyst Consumer App",
     "location": "Amsterdam, Netherlands",
@@ -534,6 +500,28 @@
     "date_posted": null,
     "description": "",
     "notes": "Via DOM link heuristic (Playwright)."
+  },
+  {
+    "company": "NVIDIA Netherlands B.V.",
+    "job_title": "Senior Forward Deployed Engineer, Post-Training",
+    "location": "3 Locations",
+    "careers_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
+    "job_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Netherlands-Remote/Senior-Solutions-Architect--FDE_JR2031044-1",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API."
+  },
+  {
+    "company": "Zendesk Netherlands B.V.",
+    "job_title": "Senior Sales Product Specialist",
+    "location": "7 Locations",
+    "careers_url": "https://zendesk.wd1.myworkdayjobs.com/zendesk",
+    "job_url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Remote-United-Kingdom/Senior-Sales-Product-Specialist_R35901",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API."
   },
   {
     "company": "HelloFresh Netherlands B.V.",

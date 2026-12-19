@@ -6798,5 +6798,20 @@
   "fit": "Domain fit, location, and quantitative background.",
   "gap": "Language barrier, lack of direct PM experience.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=94f92817771d67b9": {
+  "fit": "Domain overlap modest, MBA leadership",
+  "gap": "Lacks full‑time product ownership experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=1b6875c226feaf04": {
+  "fit": "Operations background matches BA process-heavy requirements.",
+  "gap": "Too senior; lacks required business analysis experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=a31a061b69a1f6cb": {
+  "fit": "Matches technical/analytical requirements and Rotterdam location.",
+  "gap": "Lack of 3-5 years BA/Insurance experience.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
