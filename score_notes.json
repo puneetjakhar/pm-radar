@@ -6813,5 +6813,25 @@
   "fit": "Matches technical/analytical requirements and Rotterdam location.",
   "gap": "Lack of 3-5 years BA/Insurance experience.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503476241": {
+  "fit": "Matches potential for PO/PM entry-level roles.",
+  "gap": "Lack of description makes verification impossible.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4427707454": {
+  "fit": "Security domain, analytical background",
+  "gap": "Limited Dutch, no full PM track",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503453730": {
+  "fit": "Matches desired role type and seniority level.",
+  "gap": "Lack of full-time product management track record.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4428810482": {
+  "fit": "Matches 'Product Owner' role level.",
+  "gap": "BauWatch is physical security; Dutch language risk.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
