@@ -6743,5 +6743,15 @@
   "fit": "Government domain, operations-heavy background, stakeholder management skills.",
   "gap": "Requires fluent Dutch, deep domain knowledge, seniority.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010341451149": {
+  "fit": "communication focus, not product",
+  "gap": "lacks product management responsibilities",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010355817598": {
+  "fit": "Matches functional title and industrial context",
+  "gap": "Likely physical goods role, not software product",
+  "by": "gemini-3.1-flash-lite"
  }
 }
