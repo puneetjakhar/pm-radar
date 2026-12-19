@@ -6788,5 +6788,10 @@
   "fit": "Matches functional role for career transition.",
   "gap": "Likely focuses on CRM/Service tools, not tech.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504356678": {
+  "fit": "Product Owner role in relevant tech domain",
+  "gap": "Dutch title implies fluent Dutch requirement",
+  "by": "gemini-3.5-flash"
  }
 }
