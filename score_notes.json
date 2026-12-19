@@ -6768,5 +6768,25 @@
   "fit": "Matches desired role and geographic location",
   "gap": "Lack of clear JD makes assessment uncertain",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010358630062": {
+  "fit": "operations background, MBA",
+  "gap": "no construction PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503972955": {
+  "fit": "Product ownership aligns with MBA career goals.",
+  "gap": "Likely requires Dutch, HR domain gap.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502314926": {
+  "fit": "Operates within Dutch engineering ecosystem",
+  "gap": "Likely not a tech product management role",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4492127989": {
+  "fit": "Matches functional role for career transition.",
+  "gap": "Likely focuses on CRM/Service tools, not tech.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
