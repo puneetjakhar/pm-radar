@@ -204,17 +204,6 @@
     "notes": "Via Ashby API."
   },
   {
-    "company": "Alliander N.V.",
-    "job_title": "Productmanager Pricing",
-    "location": "ARNHEM",
-    "careers_url": "https://alliander.wd3.myworkdayjobs.com/alliander",
-    "job_url": "https://alliander.wd3.myworkdayjobs.com/alliander/job/ARNHEM/Productmanager-Pricing_JR20207",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API."
-  },
-  {
     "company": "BCG Amsterdam",
     "job_title": "Product Management",
     "location": "Netherlands",
@@ -357,6 +346,18 @@
     "date_posted": "2026-11-06",
     "description": "Jobs at bol - Working at bol Jobs Explore bol Product Tech Commerce Data & Analytics Logistics Platform Marketing People& FinTech Finance & Business Support About bol ESG Our culture Diversity & inclusion What you get in return Application process Moving to NL Life at Stories Early Careers Women in Tech Login ENG Nederlands English Jobs Explore bol Product Tech Commerce Data & Analytics Logistics Platform Marketing People& FinTech Finance & Business Support About bol ESG Our culture Diversity & inclusion What you get in return Application process Moving to NL Life at Stories Early Careers Women in Tech Login Nederlands English Whatever you're looking for find it at bol Building the future of retail together For example: | Filters 50 jobs found Product Product Management Product Manager - Purchase Execution Bachelor / Master 4.800-5.600 Utrecht 4-7 year Bouw mee aan de schaalbare inkooptechnologie die zorgt dat onze artikelen altijd beschikbaar zijn voor miljoenen klanten Finance & Business Support Intern Internship Finance Operations Bachelor / MBO 550 Utrecht Student Ready to build your finance skills, tinker with automation, and help shape changing processes? Join our team! Marketing Intern Stage Campagnes & Promoties \u2013 Domestic Appliances Bachelor / Master 550 Utrecht Commerce Intern Stagiair Customer & Partner Insights Bachelor / Master 550 Utrecht Student De stem van onze klanten en partners Commerce Commercial Partnering Retail Media Consultant FMCG Bachelor / Master 5.500-6.500 Utrecht 7-10 year How do you help the largest FMCG brands win at the intersection of media, commerce, and consumer behaviour? Can't find the perfect job yet? Our jobalert lets you know when there is a fitting match for you. Sign-up Finance & Business Support Business Partnering Business Controller \u2013 Product, Tech & Data Bachelor / Master 3.700-4.600 Utrecht 1-4 year Partner with Product, Tech & Data to drive financial control and informed decision-making Marketing Marketing Media Manager Bachelor / Master 5.000-6.000 Utrecht 7-10 year Bouw met slimme mediakeuzes aan een sterker bol-merk Finance & Business Support Business Partnering Business Controller Logistiek Bachelor / Master 5.100-6.400 Utrecht 7-10 year Finance business partner van logistiek Data & Analytics Data Analysis Marketing Intelligence Analyst Bachelor / Master 4.300-5.100 Utrecht 4-7 year Help jij ons om miljoenen klanten relevanter te bereiken en onze owned channels naar een hoger niveau te tillen? People& Leadership Manager Fraud Detection & Investigations Bachelor / Master 6.200-7.600 Utrecht 7-10 year Bouwen aan een veilige en betrouwbare handelsomgeving voor miljoenen klanten en partners van bol 1 2 3 \u2026 5 FAQ Contact Privacy Cookies \u00a9 1999 - 2026",
     "notes": "Dept: Product. Via Greenhouse board."
+  },
+  {
+    "company": "Just Eat Takeaway.com",
+    "job_title": "GTM Manager - Consumer Pricing",
+    "location": "Netherlands",
+    "careers_url": "https://careers.justeattakeaway.com/global/en/the-netherlands",
+    "job_url": "https://careers.justeattakeaway.com/global/en/job/R_054038/GTM-Manager-Consumer-Pricing",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "description": "",
+    "notes": "Via DOM link heuristic (Playwright)."
   },
   {
     "company": "Picnic Technologies B.V.",
