@@ -6948,5 +6948,30 @@
   "fit": "Relevant e-commerce pricing domain experience.",
   "gap": "Seniority mismatch; candidate lacks PM experience.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503673176": {
+  "fit": "MBA, strategy, GTM background",
+  "gap": "Limited product mgmt, beginner Dutch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503667756": {
+  "fit": "Matches desired role and geographic location.",
+  "gap": "Lack of full-time PM track record.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4492655926": {
+  "fit": "Matches desired product role in Netherlands",
+  "gap": "No description provided; limited Dutch fluency",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503658149": {
+  "fit": "Analyst role matches operations/strategy skillset",
+  "gap": "Title is not product management",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=f6e40a5565f49ba4": {
+  "fit": "domain mismatch, no growth marketing",
+  "gap": "no Dutch, no partner‑growth experience",
+  "by": "groq gpt-oss-120b"
  }
 }
