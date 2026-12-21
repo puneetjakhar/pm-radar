@@ -7113,5 +7113,15 @@
   "fit": "Matches desired role type and location",
   "gap": "No description; unsure of product domain",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=c6a1c2a6e0cee944": {
+  "fit": "Strong alignment with mission and operations background.",
+  "gap": "Lacks specific eCommerce/Web product management experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=a72544dc43c96d57": {
+  "fit": "Operations background and mission-alignment.",
+  "gap": "Requires senior experience in product leadership.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
