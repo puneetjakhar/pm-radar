@@ -7068,5 +7068,20 @@
   "fit": "Domain & MBA align",
   "gap": "Limited product ownership experience",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=a54eb85313d06603": {
+  "fit": "domain and language mismatch",
+  "gap": "no Dutch fluency, not digital",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504826439": {
+  "fit": "MBA, analytical, some product exposure",
+  "gap": "no trading product experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN/job/ACT-Amsterdam---Acanthus/Product-Owner---Product-Manager-for-Savings_REQ-10124476": {
+  "fit": "MBA, analytical, leadership",
+  "gap": "Lack Dutch, finance experience",
+  "by": "groq gpt-oss-120b"
  }
 }

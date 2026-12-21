@@ -25,18 +25,6 @@
   },
   {
     "company": "Adyen N.V.",
-    "job_title": "Product Manager - Business Intelligence and Data DevEx",
-    "location": "Amsterdam, Netherlands",
-    "careers_url": "https://careers.adyen.com",
-    "job_url": "https://job-boards.greenhouse.io/adyen/jobs/8411308",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": "2026-11-23",
-    "description": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&amp;M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.&nbsp; For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Product Manager - Business Intelligence and Data DevEx At Platform Engineering, our group is building the foundation that lets Adyen unlock the full power of its 20 years of payments data. That data is a powerful asset, but it only reaches its full potential when combined with the right platform and solid processes. That\u2019s why Business Intelligence, Data Analytics and Data Developer Experience, within the Application Intelligence portfolio, are key for Adyen\u2019s success. &nbsp; Within the Application Intelligence portfolio, we provide the tools and foundations behind Adyen's data products: from insights dashboards and self-service analytics to data pipelines and data applications. Our tools serve 5000+ active users today. As Product Manager, you will own the end-to-end experience of three groups of users: Business consumers - product managers, commercial, operations and second-line teams who need fast, trustworthy answers. You will evolve our conversational analytics experience, so anyone can ask questions of our data in plain language and act on the answer; Data analysts - who explore large datasets, build dashboards, run experiments and automate insights. You will make it easier for them to go from question to reliable, shareable insight; Data engineers - who build, test, deploy and operate the pipelines and data applications everyone else depends on. You will shape how they develop data apps on our platform, from the first line of code to production. You will work hand in hand with engineering teams and senior product colleagues to turn user insight into a clear roadmap, and make sure what we ship is adopted. What you\u2019ll do Own the strategy for how people at Adyen use data, from business consumers to data analysts and data engineers, aligned with the broader Data Platform strategy. Translate that strategy into a roadmap. Balance short-term user needs with long-term platform investments, and align engineering and stakeholders on direction and trade-offs. Run continuous discovery with all three user groups (interviews, usage data, support channels) and turn what you learn into clear problem statements and priorities. Define success metrics such as adoption, time-to-insight and developer productivity. Use them to steer the roadmap and to show the impact on how fast Adyen delivers data products. Proactively identify",
-    "notes": "Dept: Product Management. Via Greenhouse board."
-  },
-  {
-    "company": "Adyen N.V.",
     "job_title": "Senior Product Manager - Split Payments",
     "location": "Amsterdam, Netherlands",
     "careers_url": "https://careers.adyen.com",
@@ -190,6 +178,61 @@
     "date_posted": "2026-12-11",
     "description": "Product Delivery Manager II - In Person Payments Build with us Businesses deserve better from finance. Less friction, more freedom. Since 2004, Mollie has been on a mission to make payments and money management effortless for every business in Europe. Today, more than 250,000 companies trust our all-in-one platform to get paid, manage money and grow on their terms. Simple, scalable and built with real businesses in mind. We\u2019re one of Europe\u2019s fastest-growing fintechs, with 900+ Mollies across 12+ locations. Our people make this growth possible. We move fast, build with purpose and care deeply about our customers. Whether you\u2019re solving problems, building market-leading products or exploring how AI can make work smarter, you\u2019ll have the freedom to create and the trust to deliver. If you\u2019re ready to grow, shape the future of fintech and join an ambitious, high-performing team, this is the place for you. Your impact The payments team within IPP encompasses two key areas: Core-backend processing and our Mollie built applications running across devices. As Product Delivery Manager, you'll own high-impact projects across these solutions. Your job is to make sure every in-person transaction is fast, reliable, resilient, and seamlessly routed from our terminals and tap-to-pay solutions to our processing engine. Every physical transaction Mollie processes runs through what these teams deliver, so reliability and performance directly impact our business. You'll have direct ownership of high-impact projects across the payment backbone for one of our fastest-growing strategic bets. Expect complex payment problems to solve, customer-facing applications to build, and features to launch at European scale. You'll work closely with engineering leadership across both the Core-backend and Mobile-app teams, alongside Design, Partnerships, and Commercial teams. This is an individual contributor role that grows with you, allowing you to become the go-to product, technical and commercial voice for our In Store payments\u2019 strategy across devices and backend infrastructures as the team scales. What you'll ship High impact projects across the Payments team across the backend and devices\u2019 part of our solution. Expanded and optimised in person payment method support that drives merchant conversion and international coverage Enterprise grade reliability, low latency and high availability across all IPP services Evolved system architecture and technical performance, in close partnership with the engineering team. What you'll bring A proven track record of owning backend, gateway or core payment processing products Experience leading a dedicated squad of software engineers, as this is not a pure process PM role A solid technical foundation, including comfort with APIs, distributed architectures, high availability services and latency sensitive platforms Strong merchant and customer empathy, with the ability to connect core metrics to the merchant checkout experience PDM II or S",
     "notes": "Via Ashby API."
+  },
+  {
+    "company": "ING Bank N.V.",
+    "job_title": "Product Owner / Product Manager for Savings",
+    "location": "ACT (Amsterdam - Acanthus)",
+    "careers_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN",
+    "job_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN/job/ACT-Amsterdam---Acanthus/Product-Owner---Product-Manager-for-Savings_REQ-10124476",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API."
+  },
+  {
+    "company": "ING Bank N.V.",
+    "job_title": "Product Lead \u2013 Customer Content & Engagement | GJA 19",
+    "location": "ACT (Amsterdam - Acanthus)",
+    "careers_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN",
+    "job_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN/job/ACT-Amsterdam---Acanthus/Product-Lead---Customer-Content---Engagement---GJA-19_REQ-10124991-1",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API."
+  },
+  {
+    "company": "ING Bank N.V.",
+    "job_title": "Product Domain Lead Payments",
+    "location": "BMG (Amsterdam - Mendes Gans 1)",
+    "careers_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN",
+    "job_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN/job/BMG-Amsterdam---Mendes-Gans-1/Product-Domain-Lead-Payments_REQ-10124608",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API."
+  },
+  {
+    "company": "ING Bank N.V.",
+    "job_title": "Senior Product Manager ING Wonen",
+    "location": "HBP (Amsterdam - Haarlerbergpark)",
+    "careers_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN",
+    "job_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN/job/HBP-Amsterdam---Haarlerbergpark/Senior-Product-Manager-ING-Wonen_REQ-10124287-1",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API."
+  },
+  {
+    "company": "ING Bank N.V.",
+    "job_title": "BMG Head of Commercial Product Management",
+    "location": "BMG (Amsterdam - Mendes Gans 1)",
+    "careers_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN",
+    "job_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN/job/BMG-Amsterdam---Mendes-Gans-1/BMG-Head-of-Commercial-Product-Management_REQ-10124205-1",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API."
   },
   {
     "company": "BCG Amsterdam",
@@ -396,30 +439,6 @@
     "notes": "Via Picnic RSC slug extraction."
   },
   {
-    "company": "Kadaster",
-    "job_title": "Ervaren Product Owner Rechtszekerheid",
-    "location": "Netherlands",
-    "careers_url": "https://werkenbijhetkadaster.nl/vacatures/",
-    "job_url": "https://werkenbijhetkadaster.nl/vacatures/ervaren-product-owner-rechtszekerheid-1357894/",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "description": "",
-    "notes": "Via DOM link heuristic (Playwright)."
-  },
-  {
-    "company": "Goldman Sachs Bank Europe SE, Amsterdam Branch",
-    "job_title": "Platform Solutions- Richardson- Associate, Product Management- 10057855\nRichardson\u00b7United States\n\u00b7Associate",
-    "location": "Netherlands",
-    "careers_url": "https://higher.gs.com/roles",
-    "job_url": "https://higher.gs.com/roles/190453",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "description": "",
-    "notes": "Via DOM link heuristic (Playwright)."
-  },
-  {
     "company": "Netlight",
     "job_title": "Sales & Growth Manager",
     "location": "Amsterdam",
@@ -456,6 +475,18 @@
     "notes": "Via Recruitee API."
   },
   {
+    "company": "Sigma Software Group",
+    "job_title": "FORWARD DEPLOYED ENGINEER (DATA & AI)\nEurope\nPoland\nPortugal\nRomania\nUkraine\nAI Engineering\nData Engineering\nEngineering",
+    "location": "Netherlands",
+    "careers_url": "https://career.sigma.software/",
+    "job_url": "https://career.sigma.software/vacancy/forward-deployed-engineer/",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "description": "",
+    "notes": "Via DOM link heuristic (Playwright)."
+  },
+  {
     "company": "Optiver Holding B.V.",
     "job_title": "People Program Manager",
     "location": "Netherlands",
@@ -490,6 +521,17 @@
     "date_posted": null,
     "description": "",
     "notes": "Via DOM link heuristic (Playwright)."
+  },
+  {
+    "company": "Zendesk Netherlands B.V.",
+    "job_title": "Senior Sales Product Specialist",
+    "location": "7 Locations",
+    "careers_url": "https://zendesk.wd1.myworkdayjobs.com/zendesk",
+    "job_url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Remote-United-Kingdom/Senior-Sales-Product-Specialist_R35901",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API."
   },
   {
     "company": "Axon Netherlands B.V.",
