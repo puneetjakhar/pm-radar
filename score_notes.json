@@ -7183,5 +7183,20 @@
   "fit": "Strong analytical foundation, tech/product adjacent role.",
   "gap": "Junior BA, lacks fintech/payments domain expertise.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=16064a618718b1ae": {
+  "fit": "domain overlap, analytical skills",
+  "gap": "lacks pure business analyst experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495035025": {
+  "fit": "PM title matches career transition goal.",
+  "gap": "Recruitment firm role, not a product company.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4480646737": {
+  "fit": "Matches operations-heavy, industrial, technical product domain.",
+  "gap": "Likely physical/machinery product; limited digital scope.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
