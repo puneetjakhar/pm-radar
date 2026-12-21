@@ -7083,5 +7083,20 @@
   "fit": "MBA, analytical, leadership",
   "gap": "Lack Dutch, finance experience",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504047594": {
+  "fit": "Domain relevance, leadership potential",
+  "gap": "Insufficient PM experience, limited Dutch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=0a0800ca9d1c6f5b": {
+  "fit": "Operations background matches delivery-heavy programme management role.",
+  "gap": "Too senior; lacks established PM/programme leadership track.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=cdb90847437586a7": {
+  "fit": "Strong quantitative, analytical, and operational background.",
+  "gap": "Requires Dutch fluency and deep investment expertise.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
