@@ -7003,5 +7003,40 @@
   "fit": "Matches entry-level product specialist profile.",
   "gap": "Non-tech role, likely sales/recruitment focused.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503676542": {
+  "fit": "Domain mismatch",
+  "gap": "No Dutch fluency",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502875949": {
+  "fit": "mobility/maps domain, MBA background",
+  "gap": "limited Dutch proficiency",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://job-boards.greenhouse.io/bolcomen/jobs/8966799002": {
+  "fit": "analytical background, MBA",
+  "gap": "lacks senior PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504003404": {
+  "fit": "MBA, analytical, domain relevance",
+  "gap": "No Dutch fluency",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4434307683": {
+  "fit": "some product leadership potential",
+  "gap": "lacks fintech domain, seniority",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503693355": {
+  "fit": "entry-level product role, relevant domain",
+  "gap": "lacks full product management experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504588924": {
+  "fit": "entry-level PM, relevant domain",
+  "gap": "no proven PM track record",
+  "by": "groq gpt-oss-120b"
  }
 }
