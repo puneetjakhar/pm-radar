@@ -6893,5 +6893,45 @@
   "fit": "Strong academic/analytical background, operations/stakeholder management…",
   "gap": "Requires Dutch fluency, deep security expertise, vetting.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://job-boards.greenhouse.io/bolcomen/jobs/8961848002": {
+  "fit": "strong analytical, MBA, cross‑functional experience",
+  "gap": "lacks senior PM track, domain, Dutch fluency",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502865290": {
+  "fit": "strong analytical background, MBA, domain relevance",
+  "gap": "limited full-time product shipping experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://careers.bol.com/en/job/senior-product-manager-attract-engage/": {
+  "fit": "some domain relevance, MBA",
+  "gap": "lacks senior PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4502862600": {
+  "fit": "MBA, analytical, domain relevance",
+  "gap": "Limited Dutch proficiency",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503648813": {
+  "fit": "MBA, analytical, domain match",
+  "gap": "No proven PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503656609": {
+  "fit": "Mobility/maps domain, MBA background",
+  "gap": "Limited Dutch proficiency",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496589949": {
+  "fit": "Strong analytical, product exposure",
+  "gap": "Limited product ownership",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://job-boards.greenhouse.io/adyen/jobs/8505924": {
+  "fit": "cross‑functional strategy, analytical background",
+  "gap": "limited direct product management experience",
+  "by": "groq gpt-oss-120b"
  }
 }
