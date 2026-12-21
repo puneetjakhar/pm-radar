@@ -7148,5 +7148,40 @@
   "fit": "Strong overlap in industrial operations and chemistry.",
   "gap": "Requires specific chemical engineering background and domain.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504041214": {
+  "fit": "Matches technical background, Amsterdam location.",
+  "gap": "Requires coding skills; lacks software PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504878905": {
+  "fit": "Matches desired product management career pivot",
+  "gap": "No description; potential seniority or language mismatch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=6769f13fa2663770": {
+  "fit": "Leverages stakeholder management and communication skills.",
+  "gap": "This is a communications/marketing role, not PM.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504849098": {
+  "fit": "Strong operational background and engineering degree.",
+  "gap": "Physical medical product, not a tech role.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=cfb1de37eed1b9af": {
+  "fit": "Strong operational background, mobility/hardware experience, mission alignment.",
+  "gap": "Lacks direct software/OS product management track record.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=8cecddf34acee134": {
+  "fit": "Matches career level, location, and operations/engineering background.",
+  "gap": "Minimal; lacks shipping software-specific products.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=1f6fc4298dd74375": {
+  "fit": "Strong analytical foundation, tech/product adjacent role.",
+  "gap": "Junior BA, lacks fintech/payments domain expertise.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
