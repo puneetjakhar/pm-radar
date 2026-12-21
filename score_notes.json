@@ -6848,5 +6848,45 @@
   "fit": "Matches domain-heavy industry and operational background.",
   "gap": "Candidate lacks senior-level Product Management experience.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010358921142": {
+  "fit": "Close to product analysis",
+  "gap": "No product manager experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010357365469": {
+  "fit": "Operational background aligns with PO focus.",
+  "gap": "Lack of core product experience; banking domain.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010358719404": {
+  "fit": "Matches domain interest, Product Owner role.",
+  "gap": "Requires fluency in Dutch, senior experience level.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010358495624": {
+  "fit": "Strong domain alignment with industrial technology.",
+  "gap": "No description; unverified seniority level.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1009627532345": {
+  "fit": "Tech analytics background, MBA, relevant domain",
+  "gap": "Limited PM experience, no Dutch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010358247327": {
+  "fit": "Matches domain-agnostic junior/mid-level product roles",
+  "gap": "Lacks fintech domain and deep engineering expertise",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010358921016": {
+  "fit": "Aligns with her analytical and operational background.",
+  "gap": "Senior role requires specific insurance industry expertise.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010349928607": {
+  "fit": "Mobility/maps domain edge",
+  "gap": "Limited Dutch proficiency",
+  "by": "groq gpt-oss-120b"
  }
 }
