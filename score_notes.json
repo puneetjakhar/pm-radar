@@ -7053,5 +7053,10 @@
   "fit": "MBA, analytical, relevant tech background",
   "gap": "Limited Dutch, no full PM experience",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504019367": {
+  "fit": "Matches domain (industrial/energy) and location.",
+  "gap": "Lack of full-time PM experience.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
