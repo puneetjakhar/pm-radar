@@ -7123,5 +7123,30 @@
   "fit": "Operations background and mission-alignment.",
   "gap": "Requires senior experience in product leadership.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503902148": {
+  "fit": "Matches strategy and corporate finance background.",
+  "gap": "Requires specialized M&A experience, not product management.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502894982": {
+  "fit": "Operations background aligns with program management",
+  "gap": "Not a digital product management role",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=e46f19a4e9b87b61": {
+  "fit": "Strong operational and chemical engineering background.",
+  "gap": "Requires Agriculture sector experience and Dutch language.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=d02d8fc916376492": {
+  "fit": "Strong operational, analytical background; mission-aligned domain.",
+  "gap": "Requires more hardware/consumer electronics product lifecycle experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=351ef1c586808df2": {
+  "fit": "Strong overlap in industrial operations and chemistry.",
+  "gap": "Requires specific chemical engineering background and domain.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
