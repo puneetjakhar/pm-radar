@@ -7058,5 +7058,15 @@
   "fit": "Matches domain (industrial/energy) and location.",
   "gap": "Lack of full-time PM experience.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503655770": {
+  "fit": "Matches Product Owner/associate PM level entry.",
+  "gap": "IAM implies technical depth, lack of description.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502866554": {
+  "fit": "Domain & MBA align",
+  "gap": "Limited product ownership experience",
+  "by": "groq gpt-oss-120b"
  }
 }

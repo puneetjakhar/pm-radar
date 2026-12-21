@@ -192,83 +192,6 @@
     "notes": "Via Ashby API."
   },
   {
-    "company": "ING Bank N.V.",
-    "job_title": "BMG Head of Commercial Product Management",
-    "location": "BMG (Amsterdam - Mendes Gans 1)",
-    "careers_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN",
-    "job_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN/job/BMG-Amsterdam---Mendes-Gans-1/BMG-Head-of-Commercial-Product-Management_REQ-10124205-1",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API."
-  },
-  {
-    "company": "Philips Electronics Nederland B.V.",
-    "job_title": "Revenue Growth Manager -Consumer Store Western Europe",
-    "location": "Amsterdam",
-    "careers_url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers",
-    "job_url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Amsterdam/Revenue-Growth-Manager--Consumer-Store-Western-Europe_596278-1",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API."
-  },
-  {
-    "company": "Alliander N.V.",
-    "job_title": "Productmanager Pricing",
-    "location": "ARNHEM",
-    "careers_url": "https://alliander.wd3.myworkdayjobs.com/alliander",
-    "job_url": "https://alliander.wd3.myworkdayjobs.com/alliander/job/ARNHEM/Productmanager-Pricing_JR20207",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API."
-  },
-  {
-    "company": "Alliander N.V.",
-    "job_title": "Product Owner \u2018Netrekenmodellen On-demand\u2019",
-    "location": "ARNHEM",
-    "careers_url": "https://alliander.wd3.myworkdayjobs.com/alliander",
-    "job_url": "https://alliander.wd3.myworkdayjobs.com/alliander/job/ARNHEM/Product-Owner--Netrekenmodellen-On-demand-_JR20044-1",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API."
-  },
-  {
-    "company": "Stedin Groep N.V.",
-    "job_title": "Data Product Manager",
-    "location": "Rotterdam",
-    "careers_url": "https://stedin.wd3.myworkdayjobs.com/WerkenbijStedin",
-    "job_url": "https://stedin.wd3.myworkdayjobs.com/WerkenbijStedin/job/Rotterdam/Data-Product-Manager_JR18049-1",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API."
-  },
-  {
-    "company": "Rabobank Nederland",
-    "job_title": "Product Manager Quality Engineering",
-    "location": "Utrecht Croeselaan 18",
-    "careers_url": "https://rabobank.wd3.myworkdayjobs.com/jobs",
-    "job_url": "https://rabobank.wd3.myworkdayjobs.com/jobs/job/Utrecht-Croeselaan-18/Product-Owner-Secure-Software-Quality---Scanning_JR_00145682",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API."
-  },
-  {
-    "company": "Rabobank Nederland",
-    "job_title": "Product Manager - Software Delivery Platform",
-    "location": "Utrecht Croeselaan 18",
-    "careers_url": "https://rabobank.wd3.myworkdayjobs.com/jobs",
-    "job_url": "https://rabobank.wd3.myworkdayjobs.com/jobs/job/Utrecht-Croeselaan-18/Product-Manager---Software-Delivery-Platform_JR_00146722",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API."
-  },
-  {
     "company": "BCG Amsterdam",
     "job_title": "Product Management",
     "location": "Netherlands",
@@ -531,18 +454,6 @@
     "date_posted": "2026-10-23",
     "description": "At bunq, we're not just building a banking app; we're reshaping how people around the world experience financial freedom. As a Product Lead - Credit, you\u2019ll be instrumental in empowering our users with the flexible credit they need to support their lifestyle. You'll spearhead the entire credit domain, from ideation to international launch, building innovative solutions that are simple, transparent, and instantly accessible. Take Ownership As Product Lead - Credit, you\u2019ll play a critical role in building a product that truly supports our users' lifestyles. You'll be the driving force behind the mission: \"Give me a credit line to support my lifestyle.\" Own the entire product lifecycle for our credit offerings, from designing and implementing the product and its underlying infrastructure to continuous maintenance and improvement. Drive the strategic launch and expansion of our credit products into our current and new markets, navigating the unique complexities of each region. Obsess over the user journey, collaborating with design and engineering teams to craft a world-class, seamless, and bug-free credit experience. Work hand-in-hand with legal, risk, and compliance teams to ensure our credit products are not only innovative but also fully compliant with all regulatory requirements.",
     "notes": "Via Recruitee API."
-  },
-  {
-    "company": "Sigma Software Group",
-    "job_title": "FORWARD DEPLOYED ENGINEER (DATA & AI)\nEurope\nPoland\nPortugal\nRomania\nUkraine\nAI Engineering\nData Engineering\nEngineering",
-    "location": "Netherlands",
-    "careers_url": "https://career.sigma.software/",
-    "job_url": "https://career.sigma.software/vacancy/forward-deployed-engineer/",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "description": "",
-    "notes": "Via DOM link heuristic (Playwright)."
   },
   {
     "company": "Optiver Holding B.V.",
