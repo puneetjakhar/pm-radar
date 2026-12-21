@@ -6888,5 +6888,10 @@
   "fit": "Mobility/maps domain edge",
   "gap": "Limited Dutch proficiency",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=143ab3fff412551a": {
+  "fit": "Strong academic/analytical background, operations/stakeholder management…",
+  "gap": "Requires Dutch fluency, deep security expertise, vetting.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
