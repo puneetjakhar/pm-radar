@@ -7098,5 +7098,20 @@
   "fit": "Strong quantitative, analytical, and operational background.",
   "gap": "Requires Dutch fluency and deep investment expertise.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502669490": {
+  "fit": "Industrial domain, analytical background",
+  "gap": "Limited Dutch, no PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504066178": {
+  "fit": "High-profile tech company, relevant product domain.",
+  "gap": "Target role is far too senior.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503110497": {
+  "fit": "Matches desired role type and location",
+  "gap": "No description; unsure of product domain",
+  "by": "gemini-3.1-flash-lite"
  }
 }
