@@ -6973,5 +6973,35 @@
   "fit": "domain mismatch, no growth marketing",
   "gap": "no Dutch, no partner‑growth experience",
   "by": "groq gpt-oss-120b"
+ },
+ "https://job-boards.greenhouse.io/adyen/jobs/8437592": {
+  "fit": "Strong stakeholder, change experience",
+  "gap": "Limited Dutch, no direct program change track",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504021242": {
+  "fit": "Matches product owner role and seniority level.",
+  "gap": "Groningen location is remote from candidate's base.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504590164": {
+  "fit": "leadership, analytical background",
+  "gap": "insufficient Dutch fluency",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504575708": {
+  "fit": "Product Owner matches candidate's target profile.",
+  "gap": "Lack of job description prevents precise assessment.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503695243": {
+  "fit": "Matches Product Owner role, SaaS product domain.",
+  "gap": "Dutch language required, title/desc in Dutch.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503678515": {
+  "fit": "Matches entry-level product specialist profile.",
+  "gap": "Non-tech role, likely sales/recruitment focused.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
