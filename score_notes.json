@@ -7183,5 +7183,15 @@
   "fit": "Strong analytical foundation, tech/product adjacent role.",
   "gap": "Junior BA, lacks fintech/payments domain expertise.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=16064a618718b1ae": {
+  "fit": "Matches analytical engineering background and tech-adjacent product role",
+  "gap": "Payment industry domain lacks direct relevance",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504880407": {
+  "fit": "domain edge maps, MBA",
+  "gap": "lacks senior product experience",
+  "by": "groq gpt-oss-120b"
  }
 }
