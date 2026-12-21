@@ -7038,5 +7038,20 @@
   "fit": "entry-level PM, relevant domain",
   "gap": "no proven PM track record",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499241201": {
+  "fit": "Telecom domain, entry-level PM",
+  "gap": "Limited product experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4493837472": {
+  "fit": "domain‑edge, analytical background",
+  "gap": "seniority too high, Dutch required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503678693": {
+  "fit": "MBA, analytical, relevant tech background",
+  "gap": "Limited Dutch, no full PM experience",
+  "by": "groq gpt-oss-120b"
  }
 }
