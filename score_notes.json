@@ -6933,5 +6933,20 @@
   "fit": "cross‑functional strategy, analytical background",
   "gap": "limited direct product management experience",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504577572": {
+  "fit": "MBA, analytical, mobility domain",
+  "gap": "Insufficient senior PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504583212": {
+  "fit": "Strong operational, analytical, and MBA foundation.",
+  "gap": "Lacks required years of product management experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504579382": {
+  "fit": "Relevant e-commerce pricing domain experience.",
+  "gap": "Seniority mismatch; candidate lacks PM experience.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
