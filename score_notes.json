@@ -7293,5 +7293,25 @@
   "fit": "Customer-facing role fits her operational background.",
   "gap": "Requires engineering skills she does not have.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505164336": {
+  "fit": "domain mismatch, no coding",
+  "gap": "lacks coding skills",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503165724": {
+  "fit": "Fits PM title and NL location requirements.",
+  "gap": "Recruitment agency role, not product-led company.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504804075": {
+  "fit": "Matches location, likely client-facing.",
+  "gap": "Requires coding skills, not a PM role.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504449070": {
+  "fit": "Entry-level PM/PO scope matches profile.",
+  "gap": "Lack of direct software shipping experience.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
