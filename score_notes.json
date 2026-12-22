@@ -7418,5 +7418,10 @@
   "fit": "energy/mobility domain relevance",
   "gap": "lacks senior product experience",
   "by": "groq gpt-oss-120b"
+ },
+ "https://rabobank.wd3.myworkdayjobs.com/jobs/job/Utrecht-Croeselaan-18/Product-Owner-IAM-Domain-Orchestration_JR_00148924": {
+  "fit": "Relevant product domain; strong analytical background.",
+  "gap": "Lack of full-time PM/Fintech experience.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
