@@ -7453,5 +7453,20 @@
   "fit": "Product Owner role in the Netherlands post-MBA",
   "gap": "No IAM domain edge; no description provided",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4502314025": {
+  "fit": "MBA, analytical, mobility domain",
+  "gap": "Marketing focus, limited Dutch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://higher.gs.com/roles/190982": {
+  "fit": "Large, recognizable corporate brand.",
+  "gap": "Way too senior for post-MBA candidate.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4209683380": {
+  "fit": "Matches desired job title and location.",
+  "gap": "Lacks description, potentially senior or Dutch-required.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
