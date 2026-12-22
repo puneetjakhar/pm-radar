@@ -7263,5 +7263,10 @@
   "fit": "General product skills, MBA",
   "gap": "Domain mismatch, Dutch language",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=edf122431cc804d0": {
+  "fit": "Strong strategic, analytical, and operational background.",
+  "gap": "This is a commercial growth/marketing role, not PM.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
