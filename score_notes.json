@@ -7283,5 +7283,15 @@
   "fit": "Strong industrial/operational background aligns with domain.",
   "gap": "Physical product focus, not tech software PM.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4502002542": {
+  "fit": "Mobility/energy domain aligns with experience",
+  "gap": "Limited Dutch (A1)",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504421137": {
+  "fit": "Customer-facing role fits her operational background.",
+  "gap": "Requires engineering skills she does not have.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
