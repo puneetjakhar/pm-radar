@@ -7443,5 +7443,15 @@
   "fit": "MBA, analytical, domain relevance",
   "gap": "no senior product management experience",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=74a81b492d3c0887": {
+  "fit": "Relevant consumer tech domain, strategic mindset.",
+  "gap": "Marketing/Growth focused, not core product management.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505424245": {
+  "fit": "Product Owner role in the Netherlands post-MBA",
+  "gap": "No IAM domain edge; no description provided",
+  "by": "gemini-3.5-flash"
  }
 }
