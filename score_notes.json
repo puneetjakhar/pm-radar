@@ -7358,5 +7358,65 @@
   "fit": "Product Owner title sits close to PM",
   "gap": "Requires Lead seniority and technical depth",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010360003880": {
+  "fit": "digital product, analytical background",
+  "gap": "limited product experience, no Dutch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505197224": {
+  "fit": "Good match for entry-level PM role",
+  "gap": "No description makes it hard to confirm",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010359991819": {
+  "fit": "Matches domain (industrial/operations) and analytical background.",
+  "gap": "Likely focuses on chemicals/commodities, not digital product.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010359990173": {
+  "fit": "Matches mobility/hardware domain and operations background.",
+  "gap": "Lack of full-time software PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=fc0cff12cda29d0f": {
+  "fit": "Domain edge in mobility/maps",
+  "gap": "Insufficient senior product experience, Dutch fluency",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505408130": {
+  "fit": "Energy/mobility domain aligns with previous experience",
+  "gap": "Senior level requires proven PM track record",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505180557": {
+  "fit": "Domain alignment with energy and tech operations.",
+  "gap": "Lacks formal full-time product management experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504452290": {
+  "fit": "growth focus matches product background",
+  "gap": "limited Dutch, no senior PM track record",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504453503": {
+  "fit": "Matches growth and mobility domain interest.",
+  "gap": "Marketing-focused, not a core product manager role.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010360369186": {
+  "fit": "Growth/partner alignment",
+  "gap": "Limited Dutch, no senior PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010360644232": {
+  "fit": "limited product relevance",
+  "gap": "lacks dedicated CS experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010359986570": {
+  "fit": "energy/mobility domain relevance",
+  "gap": "lacks senior product experience",
+  "by": "groq gpt-oss-120b"
  }
 }
