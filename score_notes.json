@@ -7268,5 +7268,20 @@
   "fit": "Strong strategic, analytical, and operational background.",
   "gap": "This is a commercial growth/marketing role, not PM.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=a8a8c2c3a8d0347b": {
+  "fit": "Analytical, technical background, MBA",
+  "gap": "No direct product experience, fintech domain",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495035025": {
+  "fit": "Generic Product Manager title matches target role.",
+  "gap": "Likely food/agri focus; irrelevant domain experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4480646737": {
+  "fit": "Strong industrial/operational background aligns with domain.",
+  "gap": "Physical product focus, not tech software PM.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
