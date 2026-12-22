@@ -7218,5 +7218,50 @@
   "fit": "sustainability/analytics domain aligns",
   "gap": "lacks product‑management experience",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010358921017": {
+  "fit": "MBA, leadership, ops experience",
+  "gap": "No direct product management experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010359898123": {
+  "fit": "Matches MBA profile and product management function.",
+  "gap": "Lack of fintech/finance domain experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010359984939": {
+  "fit": "Manufacturing domain aligns with operational background.",
+  "gap": "Likely industrial product/chemicals, not digital software.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010358719321": {
+  "fit": "Matches Product Owner role for tech applications.",
+  "gap": "Dutch language fluency likely required for HR.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010354900062": {
+  "fit": "domain misaligned",
+  "gap": "Dutch fluency required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010359635291": {
+  "fit": "Strong business, operational, and stakeholder management background.",
+  "gap": "Not a product role; focus on sales/partnerships.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010354306854": {
+  "fit": "AI engineering senior lead",
+  "gap": "lacks coding experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010359295628": {
+  "fit": "Government agencies value analytical/engineering background.",
+  "gap": "Dutch fluency likely required for AIVD.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010359851204": {
+  "fit": "General product skills, MBA",
+  "gap": "Domain mismatch, Dutch language",
+  "by": "groq gpt-oss-120b"
  }
 }
