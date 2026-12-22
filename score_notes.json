@@ -7423,5 +7423,15 @@
   "fit": "Relevant product domain; strong analytical background.",
   "gap": "Lack of full-time PM/Fintech experience.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=dea055d03ad11308": {
+  "fit": "operations/security domain",
+  "gap": "lacks Dutch fluency",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503505782": {
+  "fit": "Digital product role in the Netherlands",
+  "gap": "No description available to verify exact seniority",
+  "by": "gemini-3.5-flash"
  }
 }
