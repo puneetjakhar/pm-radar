@@ -7468,5 +7468,10 @@
   "fit": "Matches desired job title and location.",
   "gap": "Lacks description, potentially senior or Dutch-required.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505181533": {
+  "fit": "Entry-level role, Netherlands based, fits transition.",
+  "gap": "Retail/fashion focus; not a digital product role.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
