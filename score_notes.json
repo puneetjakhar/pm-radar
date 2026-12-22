@@ -7348,5 +7348,15 @@
   "fit": "Strong analytics, matches post-MBA career pivot",
   "gap": "Lacks 4-6 years formal PM experience",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503069564": {
+  "fit": "Junior level in automotive domain in Netherlands",
+  "gap": "Marketing focus, not a tech product role",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4505403257": {
+  "fit": "Product Owner title sits close to PM",
+  "gap": "Requires Lead seniority and technical depth",
+  "by": "gemini-3.5-flash"
  }
 }
