@@ -7473,5 +7473,15 @@
   "fit": "Entry-level role, Netherlands based, fits transition.",
   "gap": "Retail/fashion focus; not a digital product role.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=8ef36d268da1810f": {
+  "fit": "domain overlap limited",
+  "gap": "no coding, insufficient ML experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504899134": {
+  "fit": "Product Manager title aligns with career goal.",
+  "gap": "Language requirement for Dutch and unclear seniority.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
