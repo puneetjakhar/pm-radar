@@ -7193,5 +7193,15 @@
   "fit": "domain edge maps, MBA",
   "gap": "lacks senior product experience",
   "by": "groq gpt-oss-120b"
+ },
+ "https://careers.justeattakeaway.com/global/en/job/R_054380/Project-Program-Manager-Delivery-Operations-Austria": {
+  "fit": "Operations/Program management aligns with past experience",
+  "gap": "Not a product management role",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495714509": {
+  "fit": "strong analytical background",
+  "gap": "lacks product focus",
+  "by": "groq gpt-oss-120b"
  }
 }
