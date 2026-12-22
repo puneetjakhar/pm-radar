@@ -7208,5 +7208,15 @@
   "fit": "Domain alignment with industrial operations and energy.",
   "gap": "Requires deeper technical engineering knowledge than possessed.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505132015": {
+  "fit": "Operations background aligns with process improvement.",
+  "gap": "HR branding role, not tech product management.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=13a130c549173885": {
+  "fit": "sustainability/analytics domain aligns",
+  "gap": "lacks product‑management experience",
+  "by": "groq gpt-oss-120b"
  }
 }
