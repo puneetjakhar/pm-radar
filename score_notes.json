@@ -7338,5 +7338,15 @@
   "fit": "Mobility/maps background",
   "gap": "Limited Dutch",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=0d77da005308ce70": {
+  "fit": "domain‑adjacent SaaS, strong analytical background",
+  "gap": "limited Dutch, no proven CSM track record",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505178911": {
+  "fit": "Strong analytics, matches post-MBA career pivot",
+  "gap": "Lacks 4-6 years formal PM experience",
+  "by": "gemini-3.1-flash-lite"
  }
 }
