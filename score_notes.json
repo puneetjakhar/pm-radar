@@ -7433,5 +7433,15 @@
   "fit": "Digital product role in the Netherlands",
   "gap": "No description available to verify exact seniority",
   "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=1bce25f2fcfb63b5": {
+  "fit": "Strong domain match in mobility; great culture fit.",
+  "gap": "Lack of direct software PO experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503520028": {
+  "fit": "MBA, analytical, domain relevance",
+  "gap": "no senior product management experience",
+  "by": "groq gpt-oss-120b"
  }
 }

@@ -180,39 +180,6 @@
     "notes": "Via Ashby API."
   },
   {
-    "company": "ING Bank N.V.",
-    "job_title": "Product Lead \u2013 Customer Content & Engagement | GJA 19",
-    "location": "ACT (Amsterdam - Acanthus)",
-    "careers_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN",
-    "job_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN/job/ACT-Amsterdam---Acanthus/Product-Lead---Customer-Content---Engagement---GJA-19_REQ-10124991-1",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API."
-  },
-  {
-    "company": "ING Bank N.V.",
-    "job_title": "Product Domain Lead Payments",
-    "location": "BMG (Amsterdam - Mendes Gans 1)",
-    "careers_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN",
-    "job_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN/job/BMG-Amsterdam---Mendes-Gans-1/Product-Domain-Lead-Payments_REQ-10124608",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API."
-  },
-  {
-    "company": "ING Bank N.V.",
-    "job_title": "BMG Head of Commercial Product Management",
-    "location": "BMG (Amsterdam - Mendes Gans 1)",
-    "careers_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN",
-    "job_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN/job/BMG-Amsterdam---Mendes-Gans-1/BMG-Head-of-Commercial-Product-Management_REQ-10124205-1",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API."
-  },
-  {
     "company": "BCG Amsterdam",
     "job_title": "Product Management",
     "location": "Netherlands",
@@ -266,18 +233,6 @@
     "location": "Netherlands",
     "careers_url": "https://careers.bcg.com/global/en/locations/the-netherlands",
     "job_url": "https://careers.bcg.com/global/en/job/56304/Forward-Deployed-AI-Scientist-Netherlands-BCG-X",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "description": "",
-    "notes": "Via DOM link heuristic (Playwright)."
-  },
-  {
-    "company": "Oliver Wyman Amsterdam",
-    "job_title": "Oliver Wyman - Forward Deployed Engineer \u2014 Data & Analytics Job ID is R_366366",
-    "location": "Netherlands",
-    "careers_url": "https://careers.marsh.com/global/en/oliver-wyman-early-careers-search",
-    "job_url": "https://careers.marsh.com/global/en/job/R_366366/Oliver-Wyman-Forward-Deployed-Engineer-\u2014-Data-Analytics",
     "visa_support": null,
     "relocation_support": null,
     "date_posted": null,
@@ -429,18 +384,6 @@
     "notes": "Via Picnic RSC slug extraction."
   },
   {
-    "company": "Netlight",
-    "job_title": "Sales & Growth Manager",
-    "location": "Amsterdam",
-    "careers_url": "https://jobs.lever.co/netlight",
-    "job_url": "https://jobs.lever.co/netlight/f54dd1cb-a2b3-441b-a269-a675fd77d4e2",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "description": "Role You will have the chance to be one of the most important people in a significant moment. Netlight is the company name that you might have not heard about yet, but we are on the path to being one of the most prominent companies in, not only the Netherlands but even Europe. This office is our tenth organically grown office and we are on-site in Amsterdam with some significant clients in our backpack. You will be one of our first local business developers who will be responsible for building and establishing Netlight in Amsterdam. You will be a part of building one of the most successful IT consultancy companies in Europe, with hundreds of tech companies as clients. You won\u2019t simply fill roles; you\u2019ll build the company. Your main responsibility will be around sales, engagement management and business development. The role involves: Finding and establishing new clients and engagements Manoeuvring existing client engagements Collaborating closely with consultants at Netlight to find a great match between Netlighters and client engagements To fit into this role you will probably be a person who is driven by building relationships, exploring the tech market, helping people unleash their potential and shaping Netlight. Minimum Requirements Master's degree or equivalent. Young professional / Recently graduated (approx. 0-2 years of experience) Verbal and written fluency in Dutch and in English Requirements Passion for entrepreneurship, sales, business development and IT Relevant experience, for example within entrepreneurship, sales, business development, start-ups, networking, or similar Passion for people, entrepreneurship, project management, sales and the tech community A good communicator, naturally building trust and connection Self-driven with an entrepreneur mindset, yet networking, having a strong inner drive with a great ability to cooperate Structured yet adaptive, taking responsibility for a dynamic learning environment. What we offer The possibility to be a core part of one of the most successful IT-consultancy companies in the industry - and contribute to the continued growth of our thriving Amsterdam office. Professional development and long-term career progression through knowledge sharing, mentorship, feedback, coaching, and external training. Modern and centrally located office at Herengracht 282. A culture centred around community, collaboration, and continuous learning, complemented by social and competence-building events. Everything you need to do your magic (computer, phone, mobile subscription) Transportation and health benefit Unique company structure with flat hierarchies and transparent salary model. Competitive compensation: Fixed starting salary of \u20ac4,600/month with strong progression (no commissions) About us Netlight is an international digital consulting firm, helping leading companies to succeed in the digital landscape, from advice to implementation. Our service contains the collective intelligence of more than 2200 ",
-    "notes": "Via Lever API."
-  },
-  {
     "company": "bunq B.V.",
     "job_title": "Head of Product",
     "location": "Amsterdam, Netherlands",
@@ -463,6 +406,30 @@
     "date_posted": "2026-10-23",
     "description": "At bunq, we're not just building a banking app; we're reshaping how people around the world experience financial freedom. As a Product Lead - Credit, you\u2019ll be instrumental in empowering our users with the flexible credit they need to support their lifestyle. You'll spearhead the entire credit domain, from ideation to international launch, building innovative solutions that are simple, transparent, and instantly accessible. Take Ownership As Product Lead - Credit, you\u2019ll play a critical role in building a product that truly supports our users' lifestyles. You'll be the driving force behind the mission: \"Give me a credit line to support my lifestyle.\" Own the entire product lifecycle for our credit offerings, from designing and implementing the product and its underlying infrastructure to continuous maintenance and improvement. Drive the strategic launch and expansion of our credit products into our current and new markets, navigating the unique complexities of each region. Obsess over the user journey, collaborating with design and engineering teams to craft a world-class, seamless, and bug-free credit experience. Work hand-in-hand with legal, risk, and compliance teams to ensure our credit products are not only innovative but also fully compliant with all regulatory requirements.",
     "notes": "Via Recruitee API."
+  },
+  {
+    "company": "Vinted Netherlands B.V.",
+    "job_title": "Senior Technical Program Manager, 10x Scale Infrastructure Program",
+    "location": "Amsterdam",
+    "careers_url": "https://careers.vinted.com/jobs?department=Engineering&location=Amsterdam",
+    "job_url": "https://careers.vinted.com/jobs/5027453101?gh_jid=5027453101",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "description": "Brief info about Vinted&nbsp; Our mission is to make second-hand the first choice, and we're looking for people who want to help us get there. Every day, we work together to help our members buy and sell pre-loved clothing and lifestyle items, giving each piece a second life \u2013 or even a third. The Vinted Group is made up of three business units that support this mission: Vinted Marketplace is Europe\u2019s leading platform for second-hand fashion and a go-to destination for all kinds of pre-loved items, with a growing range of categories. Our platform connects millions of members across 27 markets, helping great items find a new life. Vinted Go enhances the shipping experience with a vast network of over 500,000 pick-up and drop-off points, partnering with more than 60 carriers across Europe, with added services like item verification for peace of mind on high-value pieces. Vinted Pay is the newest part of the Vinted Group, dedicated to bringing secure, reliable payments to buyers and sellers across Europe. Seamlessly integrated into the Vinted app, it helps keep every transaction safe, efficient, and easy for our members. Founded in 2008 in Lithuania, Vinted began as a way for friends to find new homes for clothes they no longer needed. In 2019, we became Lithuania's first unicorn! Today, our headquarters remain in Vilnius, and we've grown with offices across Europe, supported by a team of over 2,500 people.&nbsp; Information about the position&nbsp; Vinted's business has grown roughly 50% a year, and our infrastructure has to be ready for 10x today's transaction volume by 2030. It means modernizing how we build, provision, and run infrastructure, with automation and self-service replacing tickets and manual work. We need a Sr. TPM to own the program that makes it happen. The 10x Scale program starts in Foundations, the domain that runs Vinted's data centers, compute, traffic routing, and cloud. It spans hardware and network provisioning, Kubernetes lifecycle automation, hybrid on-prem and cloud clusters, persistent workloads on Kubernetes, network capacity across data centers, and workload rightsizing. Scope is expanding: reaching 10x also depends on Platform, Security, and the product domains whose services run on this infrastructure. You'll be the person who connects all of it. If you want a multi-year program with real technical depth, hard numbers, and visibility at engineering leadership level, this is the role. In this position, you\u2019ll&nbsp; Own the Infrastructure for 10x scale program end to end: turn the target state into a multi-year roadmap with milestones, owners, and outcome metrics, and keep it current as the business and architecture evolve Run a portfolio of 15+ initiatives across compute, data center, network, cloud and other teams, managing the dependencies between them Grow the program beyond Foundations: bring Platform, Security, and product domains into scope, agree what each must deliver, and make those commitments visible in th",
+    "notes": "Via __NEXT_DATA__ (Playwright)."
+  },
+  {
+    "company": "Vinted Netherlands B.V.",
+    "job_title": "Senior Technical Program Manager, Frontend Technologies",
+    "location": "Amsterdam",
+    "careers_url": "https://careers.vinted.com/jobs?department=Engineering&location=Amsterdam",
+    "job_url": "https://careers.vinted.com/jobs/5079680101?gh_jid=5079680101",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "description": "Brief info about Vinted&nbsp; Our mission is to make second-hand the first choice, and we're looking for people who want to help us get there. Every day, we work together to help our members buy and sell pre-loved clothing and lifestyle items, giving each piece a second life \u2013 or even a third. The Vinted Group is made up of three business units that support this mission: Vinted Marketplace is Europe\u2019s leading platform for second-hand fashion and a go-to destination for all kinds of pre-loved items, with a growing range of categories. Our platform connects millions of members across 27 markets, helping great items find a new life. Vinted Go enhances the shipping experience with a vast network of over 500,000 pick-up and drop-off points, partnering with more than 60 carriers across Europe, with added services like item verification for peace of mind on high-value pieces. Vinted Pay is the newest part of the Vinted Group, dedicated to bringing secure, reliable payments to buyers and sellers across Europe. Seamlessly integrated into the Vinted app, it helps keep every transaction safe, efficient, and easy for our members. Founded in 2008 in Lithuania, Vinted began as a way for friends to find new homes for clothes they no longer needed. In 2019, we became Lithuania's first unicorn! Today, our headquarters remain in Vilnius, and we've grown with offices across Europe, supported by a team of over 2,500 people.&nbsp; Information about the position&nbsp; AI is changing how software gets built. We want to use it to ship faster and with higher quality on web, iOS, and Android, with AI agents taking on more of the routine work. We need a Senior Technical Program Manager (TPM) to own the program that makes it happen. The program starts in Frontend Technologies, which builds what every product team ships on: the design system, prototyping tools, delivery pipelines, and observability. It also covers our move to agentic coding. If you want to shape how we build software with AI, in a multi-year program with real technical depth and visibility at engineering leadership level, this is the role. You'll report to the Director of Engineering, Frontend Technologies, and work closely with our staff engineers and engineering managers. In this position, you\u2019ll&nbsp; Own the program end to end: a multi-year roadmap with milestones, owners, and outcome metrics Run cross-platform initiatives across web, iOS, Android, and design system teams, and manage the dependencies between them Lead the move to AI-assisted delivery with our staff engineers: pilot agentic coding workflows, set quality gates, and scale what works Drive adoption across product and platform teams, from design system migrations to new delivery workflows Track the numbers that show progress: delivery speed, pipeline reliability, app performance, and time from idea to live experiment Run the program rhythm and be the single source of truth on status, risks, and trade-offs for engineering leadership You may al",
+    "notes": "Via __NEXT_DATA__ (Playwright)."
   },
   {
     "company": "Sigma Software Group",
@@ -523,6 +490,30 @@
     "date_posted": "2026-09-08",
     "description": "Join Axon and be a Force for Good. At Axon, we\u2019re on a mission to Protect Life. We\u2019re explorers, pursuing society\u2019s most critical safety and justice issues with our ecosystem of devices and cloud software. Like our products, we work better together. We connect with candor and care, seeking out diverse perspectives from our customers, communities and each other. Life at Axon is fast-paced, challenging and meaningful. Here, you\u2019ll take ownership and drive real change. Constantly grow as you work hard for a mission that matters at a company where you matter. Location: Amsterdam, Netherlands OR Germany - Remote Travel: up to 40% within DACH, Benelux, Nordics (an other European countries as needed) Reports to: Director, Professional Services, EMEA &nbsp; Your Impact As a Senior Technical Project Manager, you\u2019ll lead high-visibility projects, directly contributing to the development and implementation of solutions that truly make a difference. In this role, you\u2019ll tackle complex challenges, working with some of the most advanced technologies in the industry, including cloud and on-prem platforms, and mission-critical systems. You\u2019ll have the opportunity to collaborate with brilliant minds across professional services, sales, engineering, product, and customer teams to deliver solutions that save lives and enhance public trust. At Axon, we\u2019re driven by a powerful mission: to protect life, capture truth, and accelerate justice. We\u2019re growing rapidly, and this is your chance to make a lasting impact at a company where innovation meets purpose. What You\u2019ll Do Program &amp; Project Management Manage all aspects of complex enterprise-grade product deployments Oversee project milestones, resource planning, scope, timeline, and risk management. Manage cross-functional stakeholders to ensure alignment, transparency, and on-time delivery. Ensures project milestones and deadlines are met and associated documentation supports customer acceptance for purposes of revenue recognition Support pre-sales scoping and post-sales implementation handoff. Operates with a sense of urgency, accuracy, and detail-orientation, while maintaining consistent lines of communication with all teams involved in each project Maintain customer confidence, especially in high-pressure situations Remain organized and focused on removing obstacles through creativity and adaptation to rapidly changing circumstances Partner Management Own the relationship with 3rd party integrator and the client throughout the length of the contract Stakeholder Collaboration Work closely with Professional Services, Product Managers, and Engineers to align program execution with business goals. Act as a liaison between customers and internal teams to manage change requests, solution feasibility, and roadmap alignment. Process Improvement Identify process inefficiencies and propose improvements to increase deployment speed, quality, and customer satisfaction. Contribute to internal SOPs, implementation playbooks,",
     "notes": "Dept: 1559 GSS International PSO. Via Greenhouse board."
+  },
+  {
+    "company": "Mews Systems B.V.",
+    "job_title": "Product Builder - Payments",
+    "location": "Netherlands, Netherlands",
+    "careers_url": "https://job-boards.greenhouse.io/mewssystems",
+    "job_url": "https://www.mews.com/en/careers/jobs/5084206101?gh_jid=5084206101",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": "2026-12-18",
+    "description": "Help make the world more hospitable The hospitality industry is uniquely human, and it deserves technology that\u2019s just as inspiring as the people behind it. At Mews, we\u2019re transforming the industry with a platform that helps hotels run smarter, move faster and create better guest experiences. You\u2019ll work with smart, curious people who care deeply about what they do. You\u2019ll have autonomy and the trust to make good decisions and move quickly. And you\u2019ll enjoy a real sense of purpose as you see the impact of what we\u2019re building. If you\u2019re motivated by ownership, curiosity and meaningful impact, and are driven to deliver consistent high performance, you\u2019ll feel at home here. About the role Let's get into the specifics. It\u2019s impossible to capture every nuance of a role \u2013 especially at a rapidly growing company like Mews \u2013 but if we had to distil it into a job description (which we do because this is a job description), it would be this: As Product Builder - Payments at Mews, you would own AI-native products for how hotels handle payments, taking each initiative from the first definition of the problem to shipped, measured results for customers. This is a greenfield area, so you set the scope, build the first version and decide what happens next. It is a new role, created because we are building out payments in our finance suite, and Mews is growing fast in a complex, multi-property hospitality market where these tools can be built and used at scale. You would work alongside Product Managers and Designers where relevant, but the calls are yours: you define the problem, prototype, ship to production and stay close enough to see what the result is for customers. The scope is broad, covering product-led growth mechanics, intelligent onboarding and automation workflows, multi-property operational tooling and AI-powered co-pilot experiences, all connected to the wider finance suite of payments, accounts, accounting and payables. Hotels run payments across multiple properties, and the tools they need often do not exist yet. Customers are asking for smarter, more integrated tools, and we want the finance suite to be the best platform for hospitality businesses. We use automation, clean UX patterns and AI-driven experiences where they help, so the job gets done for the customer instead of handing them the tools to do it. What you would do &nbsp; Take end-to-end ownership of payments product initiatives: define the problem, prototype the solution, ship to production and iterate on real customer feedback Build AI-native payments features and co-pilot experiences as core product components, making the engineering decisions about the underlying models and infrastructure that power them Use tools like Claude, Cursor and Lovable to ship faster, and turn what works into reusable approaches that other engineering teams can adopt Shape and implement systems across product-led growth, onboarding automation, multi-property business intelligence and AI-powered workflows E",
+    "notes": "Dept: RND Fintech. Via Greenhouse board."
+  },
+  {
+    "company": "Mews Systems B.V.",
+    "job_title": "VP of Product & Engineering - Back of House",
+    "location": "Czechia; France; Germany; Ireland; Netherlands; Spain; Sweden; United Kingdom; United States, Netherlands",
+    "careers_url": "https://job-boards.greenhouse.io/mewssystems",
+    "job_url": "https://www.mews.com/en/careers/jobs/4969940101?gh_jid=4969940101",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": "2026-09-14",
+    "description": "Help make the world more hospitable The hospitality industry is uniquely human, and it deserves technology that\u2019s just as inspiring as the people behind it. At Mews, we\u2019re transforming the industry with a platform that helps hotels run smarter, move faster and create better guest experiences. You\u2019ll work with smart, curious people who care deeply about what they do. You\u2019ll have autonomy and the trust to make good decisions and move quickly. And you\u2019ll enjoy a real sense of purpose as you see the impact of what we\u2019re building. If you\u2019re motivated by ownership, curiosity and meaningful impact, and are driven to deliver consistent high performance, you\u2019ll feel at home here. About the role Let's get into the specifics. It\u2019s impossible to capture every nuance of a role \u2013 especially at a rapidly growing company like Mews \u2013 but if we had to distil it into a job description (which we do because this is a job description), it would be this: This role owns Product and Engineering for Back of House, one of the most complex, multi-service domains on the Mews platform. Back of House covers the operational core that hotel teams rely on every day, and it needs someone who can set the product direction and run the engineering behind it, together. That combined mandate, product and engineering under one person at VP level, is rare, and the scale of hospitality technology right now makes it worth doing well. You'll own the full domain: strategy, roadmap, and the engineering org that builds it, working closely and collaboratively with globally distributed teams across multiple time zones, and reporting into senior leadership. This isn't a narrow platform mandate. It spans product and engineering together, with the scope to make real calls on both, and the trust to run it as one connected domain. Back of House software has to stay reliable at all times and keep improving, without ever pausing customer delivery to get there. The next phase of this role is about applying AI directly to the systems that support hotel teams, not just internal tooling, at a scale most engineering leaders never get to work at. What you would do Own product and engineering strategy for Back of House end to end, across a genuinely multi-service architecture. Run globally distributed engineering teams across multiple time zones, building the structures that let them ship together. Build out a management team and develop senior ICs, growing a culture that holds up at scale. Improve reliability, performance and technical debt as ongoing disciplines, without stopping delivery to do it. Decide where AI genuinely belongs in the Back of House product, and ship AI-driven improvements that change how hotel teams work day to day. AI Fluency Level 4: in this role that means going beyond using AI to move faster yourself. You'll decide where AI belongs in the Back of House product, understand the underlying models and infrastructure well enough to make real engineering calls about them, and have already",
+    "notes": "Dept: Back of House. Via Greenhouse board."
   },
   {
     "company": "Lemonade B.V.",
