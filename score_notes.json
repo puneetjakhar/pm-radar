@@ -7313,5 +7313,30 @@
   "fit": "Entry-level PM/PO scope matches profile.",
   "gap": "Lack of direct software shipping experience.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504428692": {
+  "fit": "Mobility/maps domain, MBA background",
+  "gap": "No Dutch fluency, limited PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Amsterdam/Mobile-App-Advertising-and-Growth-Manager-Personal-Health---MCC---WH_593320": {
+  "fit": "Matches growth, mobile, and Philips domain.",
+  "gap": "Likely marketing/growth focus, not core product management.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504439637": {
+  "fit": "Physical product/technical focus aligns with engineering background.",
+  "gap": "Physical product focus, lacks digital PM transition.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503183373": {
+  "fit": "Matches domain (infrastructure/energy) and engineering background.",
+  "gap": "Language barrier (Dutch title) and experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505158969": {
+  "fit": "Mobility/maps background",
+  "gap": "Limited Dutch",
+  "by": "groq gpt-oss-120b"
  }
 }
