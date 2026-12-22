@@ -7483,5 +7483,10 @@
   "fit": "Product Manager title aligns with career goal.",
   "gap": "Language requirement for Dutch and unclear seniority.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505473837": {
+  "fit": "Matches operational leadership and stakeholder management experience.",
+  "gap": "Ambiguous role, likely requires deeper technical background.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
