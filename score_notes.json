@@ -7528,5 +7528,10 @@
   "fit": "Analytical background matches data migration projects",
   "gap": "Functional business analysis, not a product role",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=6ec7bb7e25190dbc": {
+  "fit": "Strong strategic background, operational domain experience.",
+  "gap": "Language barrier (Dutch) and public sector bureaucracy.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
