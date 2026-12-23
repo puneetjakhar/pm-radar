@@ -7708,5 +7708,10 @@
   "fit": "MBA, product background",
   "gap": "Limited GTM, Dutch fluency",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504906082": {
+  "fit": "Full-time PM role in the Netherlands",
+  "gap": "Fashion retail domain; no job description available",
+  "by": "gemini-3.5-flash"
  }
 }
