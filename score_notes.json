@@ -7658,5 +7658,30 @@
   "fit": "Mobility domain, analytical background",
   "gap": "Insufficient Dutch fluency",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503819820": {
+  "fit": "MBA, analytical, product basics",
+  "gap": "life science domain mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504699599": {
+  "fit": "Matches operational and program management background",
+  "gap": "Recruiting agency role, not product management",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504693536": {
+  "fit": "Technical operations background aligns with deployment roles",
+  "gap": "Requires coding skills and engineering focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505980032": {
+  "fit": "Post-MBA product role in target location",
+  "gap": "Requires senior PM experience and fintech domain",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4505948826": {
+  "fit": "Matches analytical background and post-MBA level",
+  "gap": "No description; generic BA may lack product focus",
+  "by": "gemini-3.5-flash"
  }
 }
