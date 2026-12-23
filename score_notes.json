@@ -7518,5 +7518,10 @@
   "fit": "Energy domain matches previous industrial experience perfectly.",
   "gap": "Title implies support-heavy, less strategic product role.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://rabobank.wd3.myworkdayjobs.com/jobs/job/Utrecht-Winthontlaan-171/IT-Business-Analyst-D---Technical-Enablement_JR_00148803": {
+  "fit": "Strong analytical and business systems background.",
+  "gap": "Not a product role; lacks financial domain.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
