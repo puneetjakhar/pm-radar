@@ -7613,5 +7613,25 @@
   "fit": "Matches her industrial and operational engineering background.",
   "gap": "Lacks full-time software PM experience.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010361894484": {
+  "fit": "Domain edge, MBA, analytical",
+  "gap": "No proven PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505950557": {
+  "fit": "Strong academic background and domain transferability.",
+  "gap": "Candidate lacks years of actual PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010360730272": {
+  "fit": "No clear fit, senior leadership role.",
+  "gap": "Candidate lacks necessary executive-level product experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505949223": {
+  "fit": "Relevant operational experience for industrial product",
+  "gap": "Likely physical/service-heavy, not pure software PM",
+  "by": "gemini-3.1-flash-lite"
  }
 }
