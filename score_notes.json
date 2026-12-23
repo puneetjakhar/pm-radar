@@ -7548,5 +7548,30 @@
   "fit": "mobility/maps domain, MBA background",
   "gap": "lack of product management experience",
   "by": "groq gpt-oss-120b"
+ },
+ "https://careers-nl.jdepeets.com/job-posting-detail/?id=744000168700889&return_url=/job-search/": {
+  "fit": "Moderate domain relevance",
+  "gap": "Limited Dutch proficiency",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503800057": {
+  "fit": "Operations background aligns with OMS domain expertise",
+  "gap": "Lack of direct software PM experience",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://careers-nl.jdepeets.com/job-posting-detail/?id=744000168700489&return_url=/job-search/": {
+  "fit": "Product Owner title aligns with MBA pivot.",
+  "gap": "Likely requires specific CRM/FMCG domain experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503596232": {
+  "fit": "Matches Product Owner/Operations role potential.",
+  "gap": "Lacks specific eCRM and domain experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504662463": {
+  "fit": "domain mismatch, limited product experience",
+  "gap": "lacks healthcare domain, Dutch language",
+  "by": "groq gpt-oss-120b"
  }
 }

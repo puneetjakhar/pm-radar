@@ -180,6 +180,94 @@
     "notes": "Via Ashby API."
   },
   {
+    "company": "Philips Electronics Nederland B.V.",
+    "job_title": "Revenue Growth Manager -Consumer Store Western Europe",
+    "location": "Amsterdam",
+    "careers_url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers",
+    "job_url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Amsterdam/Revenue-Growth-Manager--Consumer-Store-Western-Europe_596278-1",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API."
+  },
+  {
+    "company": "Philips Electronics Nederland B.V.",
+    "job_title": "Mobile App Advertising and Growth Manager Personal Health \u2013 MCC & WH",
+    "location": "Amsterdam",
+    "careers_url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers",
+    "job_url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Amsterdam/Mobile-App-Advertising-and-Growth-Manager-Personal-Health---MCC---WH_593320",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API."
+  },
+  {
+    "company": "Wolters Kluwer N.V.",
+    "job_title": "Senior Product Manager - Identity & Access Management (IAM)",
+    "location": "NLD - Alphen Aan Den Rijn",
+    "careers_url": "https://wk.wd3.myworkdayjobs.com/External",
+    "job_url": "https://wk.wd3.myworkdayjobs.com/External/job/NLD---Alphen-Aan-Den-Rijn/Senior-Product-Manager---Identity---Access-Management--IAM-_R0061114",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API."
+  },
+  {
+    "company": "Wolters Kluwer N.V.",
+    "job_title": "Director, Product Platform",
+    "location": "NLD - Alphen Aan Den Rijn",
+    "careers_url": "https://wk.wd3.myworkdayjobs.com/External",
+    "job_url": "https://wk.wd3.myworkdayjobs.com/External/job/NLD---Alphen-Aan-Den-Rijn/Director--Product-Platform_R0060056",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API."
+  },
+  {
+    "company": "Wolters Kluwer N.V.",
+    "job_title": "Senior Product Manager, Data Platform",
+    "location": "2 Locations",
+    "careers_url": "https://wk.wd3.myworkdayjobs.com/External",
+    "job_url": "https://wk.wd3.myworkdayjobs.com/External/job/NLD---Alphen-Aan-Den-Rijn/Senior-Product-Manager--Data-Platform_R0059110",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API."
+  },
+  {
+    "company": "Alliander N.V.",
+    "job_title": "Productmanager Pricing",
+    "location": "ARNHEM",
+    "careers_url": "https://alliander.wd3.myworkdayjobs.com/alliander",
+    "job_url": "https://alliander.wd3.myworkdayjobs.com/alliander/job/ARNHEM/Productmanager-Pricing_JR20207",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API."
+  },
+  {
+    "company": "Rabobank Nederland",
+    "job_title": "Product Manager Quality Engineering",
+    "location": "Utrecht Croeselaan 18",
+    "careers_url": "https://rabobank.wd3.myworkdayjobs.com/jobs",
+    "job_url": "https://rabobank.wd3.myworkdayjobs.com/jobs/job/Utrecht-Croeselaan-18/Product-Owner-Secure-Software-Quality---Scanning_JR_00145682",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API."
+  },
+  {
+    "company": "Rabobank Nederland",
+    "job_title": "Product Manager - Software Delivery Platform",
+    "location": "Utrecht Croeselaan 18",
+    "careers_url": "https://rabobank.wd3.myworkdayjobs.com/jobs",
+    "job_url": "https://rabobank.wd3.myworkdayjobs.com/jobs/job/Utrecht-Croeselaan-18/Product-Manager---Software-Delivery-Platform_JR_00146722",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API."
+  },
+  {
     "company": "BCG Amsterdam",
     "job_title": "Product Management",
     "location": "Netherlands",
@@ -288,15 +376,39 @@
     "notes": "Via DOM link heuristic (Playwright)."
   },
   {
+    "company": "JDE Peet's",
+    "job_title": "READ MORE\n(GLOBAL PRODUCT OWNER OMS )",
+    "location": "Netherlands",
+    "careers_url": "https://careers-nl.jdepeets.com/job-search/",
+    "job_url": "https://careers-nl.jdepeets.com/job-posting-detail/?id=744000168700889&return_url=/job-search/",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "description": "",
+    "notes": "Via DOM link heuristic (Playwright)."
+  },
+  {
+    "company": "JDE Peet's",
+    "job_title": "READ MORE\n(GLOBAL PRODUCT OWNER ECRM )",
+    "location": "Netherlands",
+    "careers_url": "https://careers-nl.jdepeets.com/job-search/",
+    "job_url": "https://careers-nl.jdepeets.com/job-posting-detail/?id=744000168700489&return_url=/job-search/",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "description": "",
+    "notes": "Via DOM link heuristic (Playwright)."
+  },
+  {
     "company": "Bol.com B.V.",
     "job_title": "Product Manager - Purchase Execution ",
     "location": "Utrecht, Netherlands",
     "careers_url": "https://careers.bol.com/en/jobs/",
-    "job_url": "https://job-boards.greenhouse.io/bolcomen/jobs/8963458002",
+    "job_url": "https://careers.bol.com/en/job/product-manager-purchase-execution/",
     "visa_support": null,
     "relocation_support": null,
     "date_posted": "2026-11-26",
-    "description": "Job Application for Product Manager - Purchase Execution at bol.com EN Back to jobs Product Manager - Purchase Execution Utrecht Apply x Create a Job Alert Interested in building your career at bol.com EN? Get future opportunities sent straight to your email. Create alert Apply for this job * indicates a required field Autofill my application First Name * Last Name * Preferred First Name Email * Phone Country Phone Resume/CV Attach Attach Dropbox Google Drive Enter manually Enter manually Accepted file types: pdf, doc, docx, txt, rtf Cover Letter Attach Attach Dropbox Google Drive Enter manually Enter manually Accepted file types: pdf, doc, docx, txt, rtf LinkedIn Profile Wat je met ons wilt delen Google Analytics Client ID Google Analytics Client ID for Measurement Protocol [cid] CRM consent Select... Website Google Analytics Session ID Google Analytics Session ID Submit application Powered by Greenhouse",
+    "description": "Jobs at bol - Working at bol Jobs Explore bol Product Tech Commerce Data & Analytics Logistics Platform Marketing People& FinTech Finance & Business Support About bol ESG Our culture Diversity & inclusion What you get in return Application process Moving to NL Life at Stories Early Careers Women in Tech Login ENG Nederlands English Jobs Explore bol Product Tech Commerce Data & Analytics Logistics Platform Marketing People& FinTech Finance & Business Support About bol ESG Our culture Diversity & inclusion What you get in return Application process Moving to NL Life at Stories Early Careers Women in Tech Login Nederlands English Whatever you're looking for find it at bol Building the future of retail together For example: | Filters 50 jobs found Tech Tech Expertise Security Incident Coordinator SecOps Bachelor / Master 7.200-9.000 Utrecht Lead the response to cybersecurity incidents at bol. Bring the right people together, make sure decisions are taken and keep the response moving when the pressure is on. Tech Tech Expertise Security Incident Analyst SecOps Bachelor / Master 7.200-8.200 Utrecht 7-10 year Take the technical lead on complex security investigations at bol. Turn evidence into clear recommendations that help teams respond and improve how we detect future incidents. Product Product Management Product Manager - Purchase Execution Bachelor / Master 4.800-5.600 Utrecht 4-7 year Bouw mee aan de schaalbare inkooptechnologie die zorgt dat onze artikelen altijd beschikbaar zijn voor miljoenen klanten Marketing Intern Stage Campagnes & Promoties \u2013 Domestic Appliances Bachelor / Master 550 Utrecht Commerce Intern Stagiair Customer & Partner Insights Bachelor / Master 550 Utrecht Student De stem van onze klanten en partners Can't find the perfect job yet? Our jobalert lets you know when there is a fitting match for you. Sign-up Commerce Commercial Partnering Retail Media Consultant FMCG Bachelor / Master 5.500-6.500 Utrecht 7-10 year How do you help the largest FMCG brands win at the intersection of media, commerce, and consumer behaviour? Finance & Business Support Business Partnering Business Controller \u2013 Product, Tech & Data Bachelor / Master 3.700-4.600 Utrecht 1-4 year Partner with Product, Tech & Data to drive financial control and informed decision-making Marketing Marketing Media Manager Bachelor / Master 5.000-6.000 Utrecht 7-10 year Bouw met slimme mediakeuzes aan een sterker bol-merk Finance & Business Support Business Partnering Business Controller Logistiek Bachelor / Master 5.100-6.400 Utrecht 7-10 year Finance business partner van logistiek Data & Analytics Data Analysis Marketing Intelligence Analyst Bachelor / Master 4.300-5.100 Utrecht 4-7 year Help jij ons om miljoenen klanten relevanter te bereiken en onze owned channels naar een hoger niveau te tillen? 1 2 3 \u2026 5 FAQ Contact Privacy Cookies \u00a9 1999 - 2026",
     "notes": "Dept: Partner Journeys. Via Greenhouse board."
   },
   {
@@ -304,11 +416,11 @@
     "job_title": "Senior Product Manager - Attract & Engage",
     "location": "Utrecht, Netherlands",
     "careers_url": "https://careers.bol.com/en/jobs/",
-    "job_url": "https://job-boards.greenhouse.io/bolcomen/jobs/8966799002",
+    "job_url": "https://careers.bol.com/en/job/senior-product-manager-attract-engage/",
     "visa_support": null,
     "relocation_support": null,
     "date_posted": "2026-12-01",
-    "description": "Job Application for Senior Product Manager - Attract & Engage at bol.com EN Back to jobs Senior Product Manager - Attract & Engage Utrecht Apply x Create a Job Alert Interested in building your career at bol.com EN? Get future opportunities sent straight to your email. Create alert Apply for this job * indicates a required field Autofill my application First Name * Last Name * Preferred First Name Email * Phone Country Phone Resume/CV Attach Attach Dropbox Google Drive Enter manually Enter manually Accepted file types: pdf, doc, docx, txt, rtf Cover Letter Attach Attach Dropbox Google Drive Enter manually Enter manually Accepted file types: pdf, doc, docx, txt, rtf LinkedIn Profile Wat je met ons wilt delen Google Analytics Client ID Google Analytics Client ID for Measurement Protocol [cid] CRM consent Select... Website Google Analytics Session ID Google Analytics Session ID Submit application Powered by Greenhouse",
+    "description": "Jobs at bol - Working at bol Jobs Explore bol Product Tech Commerce Data & Analytics Logistics Platform Marketing People& FinTech Finance & Business Support About bol ESG Our culture Diversity & inclusion What you get in return Application process Moving to NL Life at Stories Early Careers Women in Tech Login ENG Nederlands English Jobs Explore bol Product Tech Commerce Data & Analytics Logistics Platform Marketing People& FinTech Finance & Business Support About bol ESG Our culture Diversity & inclusion What you get in return Application process Moving to NL Life at Stories Early Careers Women in Tech Login Nederlands English Whatever you're looking for find it at bol Building the future of retail together For example: | Filters 50 jobs found Tech Tech Expertise Security Incident Coordinator SecOps Bachelor / Master 7.200-9.000 Utrecht Lead the response to cybersecurity incidents at bol. Bring the right people together, make sure decisions are taken and keep the response moving when the pressure is on. Tech Tech Expertise Security Incident Analyst SecOps Bachelor / Master 7.200-8.200 Utrecht 7-10 year Take the technical lead on complex security investigations at bol. Turn evidence into clear recommendations that help teams respond and improve how we detect future incidents. Product Product Management Product Manager - Purchase Execution Bachelor / Master 4.800-5.600 Utrecht 4-7 year Bouw mee aan de schaalbare inkooptechnologie die zorgt dat onze artikelen altijd beschikbaar zijn voor miljoenen klanten Marketing Intern Stage Campagnes & Promoties \u2013 Domestic Appliances Bachelor / Master 550 Utrecht Commerce Intern Stagiair Customer & Partner Insights Bachelor / Master 550 Utrecht Student De stem van onze klanten en partners Can't find the perfect job yet? Our jobalert lets you know when there is a fitting match for you. Sign-up Commerce Commercial Partnering Retail Media Consultant FMCG Bachelor / Master 5.500-6.500 Utrecht 7-10 year How do you help the largest FMCG brands win at the intersection of media, commerce, and consumer behaviour? Finance & Business Support Business Partnering Business Controller \u2013 Product, Tech & Data Bachelor / Master 3.700-4.600 Utrecht 1-4 year Partner with Product, Tech & Data to drive financial control and informed decision-making Marketing Marketing Media Manager Bachelor / Master 5.000-6.000 Utrecht 7-10 year Bouw met slimme mediakeuzes aan een sterker bol-merk Finance & Business Support Business Partnering Business Controller Logistiek Bachelor / Master 5.100-6.400 Utrecht 7-10 year Finance business partner van logistiek Data & Analytics Data Analysis Marketing Intelligence Analyst Bachelor / Master 4.300-5.100 Utrecht 4-7 year Help jij ons om miljoenen klanten relevanter te bereiken en onze owned channels naar een hoger niveau te tillen? 1 2 3 \u2026 5 FAQ Contact Privacy Cookies \u00a9 1999 - 2026",
     "notes": "Dept: Product. Via Greenhouse board."
   },
   {
@@ -316,11 +428,11 @@
     "job_title": "Senior Product Manager - CDD",
     "location": "Utrecht, Netherlands",
     "careers_url": "https://careers.bol.com/en/jobs/",
-    "job_url": "https://job-boards.greenhouse.io/bolcomen/jobs/8932945002",
+    "job_url": "https://careers.bol.com/en/job/senior-product-manager-cdd/",
     "visa_support": null,
     "relocation_support": null,
     "date_posted": "2026-11-06",
-    "description": "Job Application for Senior Product Manager - CDD at bol.com EN Back to jobs Senior Product Manager - CDD Utrecht Apply x Create a Job Alert Interested in building your career at bol.com EN? Get future opportunities sent straight to your email. Create alert Apply for this job * indicates a required field Autofill my application First Name * Last Name * Preferred First Name Email * Phone Country Phone Resume/CV Attach Attach Dropbox Google Drive Enter manually Enter manually Accepted file types: pdf, doc, docx, txt, rtf Cover Letter Attach Attach Dropbox Google Drive Enter manually Enter manually Accepted file types: pdf, doc, docx, txt, rtf LinkedIn Profile Website Submit application Powered by Greenhouse",
+    "description": "Jobs at bol - Working at bol Jobs Explore bol Product Tech Commerce Data & Analytics Logistics Platform Marketing People& FinTech Finance & Business Support About bol ESG Our culture Diversity & inclusion What you get in return Application process Moving to NL Life at Stories Early Careers Women in Tech Login ENG Nederlands English Jobs Explore bol Product Tech Commerce Data & Analytics Logistics Platform Marketing People& FinTech Finance & Business Support About bol ESG Our culture Diversity & inclusion What you get in return Application process Moving to NL Life at Stories Early Careers Women in Tech Login Nederlands English Whatever you're looking for find it at bol Building the future of retail together For example: | Filters 50 jobs found Tech Tech Expertise Security Incident Coordinator SecOps Bachelor / Master 7.200-9.000 Utrecht Lead the response to cybersecurity incidents at bol. Bring the right people together, make sure decisions are taken and keep the response moving when the pressure is on. Tech Tech Expertise Security Incident Analyst SecOps Bachelor / Master 7.200-8.200 Utrecht 7-10 year Take the technical lead on complex security investigations at bol. Turn evidence into clear recommendations that help teams respond and improve how we detect future incidents. Product Product Management Product Manager - Purchase Execution Bachelor / Master 4.800-5.600 Utrecht 4-7 year Bouw mee aan de schaalbare inkooptechnologie die zorgt dat onze artikelen altijd beschikbaar zijn voor miljoenen klanten Marketing Intern Stage Campagnes & Promoties \u2013 Domestic Appliances Bachelor / Master 550 Utrecht Commerce Intern Stagiair Customer & Partner Insights Bachelor / Master 550 Utrecht Student De stem van onze klanten en partners Can't find the perfect job yet? Our jobalert lets you know when there is a fitting match for you. Sign-up Commerce Commercial Partnering Retail Media Consultant FMCG Bachelor / Master 5.500-6.500 Utrecht 7-10 year How do you help the largest FMCG brands win at the intersection of media, commerce, and consumer behaviour? Finance & Business Support Business Partnering Business Controller \u2013 Product, Tech & Data Bachelor / Master 3.700-4.600 Utrecht 1-4 year Partner with Product, Tech & Data to drive financial control and informed decision-making Marketing Marketing Media Manager Bachelor / Master 5.000-6.000 Utrecht 7-10 year Bouw met slimme mediakeuzes aan een sterker bol-merk Finance & Business Support Business Partnering Business Controller Logistiek Bachelor / Master 5.100-6.400 Utrecht 7-10 year Finance business partner van logistiek Data & Analytics Data Analysis Marketing Intelligence Analyst Bachelor / Master 4.300-5.100 Utrecht 4-7 year Help jij ons om miljoenen klanten relevanter te bereiken en onze owned channels naar een hoger niveau te tillen? 1 2 3 \u2026 5 FAQ Contact Privacy Cookies \u00a9 1999 - 2026",
     "notes": "Dept: Product. Via Greenhouse board."
   },
   {
@@ -478,6 +590,17 @@
     "date_posted": null,
     "description": "",
     "notes": "Via DOM link heuristic (Playwright)."
+  },
+  {
+    "company": "Zendesk Netherlands B.V.",
+    "job_title": "Senior Sales Product Specialist",
+    "location": "7 Locations",
+    "careers_url": "https://zendesk.wd1.myworkdayjobs.com/zendesk",
+    "job_url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Remote-United-Kingdom/Senior-Sales-Product-Specialist_R35901",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API."
   },
   {
     "company": "Axon Netherlands B.V.",
