@@ -7708,5 +7708,15 @@
   "fit": "MBA, product background",
   "gap": "Limited GTM, Dutch fluency",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504529981": {
+  "fit": "MBA, analytical, some product exposure",
+  "gap": "Fluent Dutch needed, cybersecurity domain",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504906082": {
+  "fit": "Matches operations background and product management aspirations.",
+  "gap": "Non-tech/physical retail, lacks core digital product focus.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
