@@ -7598,5 +7598,15 @@
   "fit": "Matches 'Product Owner' title and operations background.",
   "gap": "Requires fluent Dutch; likely non-tech operational role.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=a8bf89718918c49a": {
+  "fit": "Operations background matches domain complexity and stakeholders.",
+  "gap": "Requires 4+ years dedicated software product experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=72332a6555c67d9e": {
+  "fit": "Domain alignment in logistics and operations.",
+  "gap": "Language requirement and Business Analyst vs PM.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
