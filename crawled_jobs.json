@@ -168,72 +168,6 @@
     "notes": "Via Ashby API."
   },
   {
-    "company": "ING Bank N.V.",
-    "job_title": "Product Owner for Savings",
-    "location": "ACT (Amsterdam - Acanthus)",
-    "careers_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN",
-    "job_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN/job/ACT-Amsterdam---Acanthus/Product-Owner---Product-Manager-for-Savings_REQ-10124476",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API."
-  },
-  {
-    "company": "ING Bank N.V.",
-    "job_title": "Product Lead \u2013 Customer Content & Engagement | GJA 19",
-    "location": "ACT (Amsterdam - Acanthus)",
-    "careers_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN",
-    "job_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN/job/ACT-Amsterdam---Acanthus/Product-Lead---Customer-Content---Engagement---GJA-19_REQ-10124991-1",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API."
-  },
-  {
-    "company": "ING Bank N.V.",
-    "job_title": "Product Domain Lead Payments",
-    "location": "BMG (Amsterdam - Mendes Gans 1)",
-    "careers_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN",
-    "job_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN/job/BMG-Amsterdam---Mendes-Gans-1/Product-Domain-Lead-Payments_REQ-10124608",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API."
-  },
-  {
-    "company": "ING Bank N.V.",
-    "job_title": "BMG Head of Commercial Product Management",
-    "location": "BMG (Amsterdam - Mendes Gans 1)",
-    "careers_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN",
-    "job_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN/job/BMG-Amsterdam---Mendes-Gans-1/BMG-Head-of-Commercial-Product-Management_REQ-10124205-1",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API."
-  },
-  {
-    "company": "Alliander N.V.",
-    "job_title": "Productmanager Pricing",
-    "location": "ARNHEM",
-    "careers_url": "https://alliander.wd3.myworkdayjobs.com/alliander",
-    "job_url": "https://alliander.wd3.myworkdayjobs.com/alliander/job/ARNHEM/Productmanager-Pricing_JR20207",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API."
-  },
-  {
-    "company": "Rabobank Nederland",
-    "job_title": "IT Business Analyst D \u2013 Technical Enablement",
-    "location": "Utrecht, Winthontlaan 171",
-    "careers_url": "https://rabobank.wd3.myworkdayjobs.com/jobs",
-    "job_url": "https://rabobank.wd3.myworkdayjobs.com/jobs/job/Utrecht-Winthontlaan-171/IT-Business-Analyst-D---Technical-Enablement_JR_00148803",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API."
-  },
-  {
     "company": "BCG Amsterdam",
     "job_title": "Product Management",
     "location": "Netherlands",
@@ -287,18 +221,6 @@
     "location": "Netherlands",
     "careers_url": "https://careers.bcg.com/global/en/locations/the-netherlands",
     "job_url": "https://careers.bcg.com/global/en/job/56304/Forward-Deployed-AI-Scientist-Netherlands-BCG-X",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "description": "",
-    "notes": "Via DOM link heuristic (Playwright)."
-  },
-  {
-    "company": "Oliver Wyman Amsterdam",
-    "job_title": "Oliver Wyman - Forward Deployed Engineer \u2014 Data & Analytics Job ID is R_366366",
-    "location": "Netherlands",
-    "careers_url": "https://careers.marsh.com/global/en/oliver-wyman-early-careers-search",
-    "job_url": "https://careers.marsh.com/global/en/job/R_366366/Oliver-Wyman-Forward-Deployed-Engineer-\u2014-Data-Analytics",
     "visa_support": null,
     "relocation_support": null,
     "date_posted": null,
@@ -438,30 +360,6 @@
     "notes": "Via Picnic RSC slug extraction."
   },
   {
-    "company": "Goldman Sachs Bank Europe SE, Amsterdam Branch",
-    "job_title": "Asset & Wealth Management - Richardson - Vice President, External Product Specialists - 10166526\nRichardson\u00b7United State",
-    "location": "Netherlands",
-    "careers_url": "https://higher.gs.com/roles",
-    "job_url": "https://higher.gs.com/roles/192119",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "description": "",
-    "notes": "Via DOM link heuristic (Playwright)."
-  },
-  {
-    "company": "Goldman Sachs Bank Europe SE, Amsterdam Branch",
-    "job_title": "Controllers-Product Controllers-Senior Analyst- Bengaluru\nBengaluru\u00b7India\n\u00b7Senior Analyst",
-    "location": "Netherlands",
-    "careers_url": "https://higher.gs.com/roles",
-    "job_url": "https://higher.gs.com/roles/189852",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "description": "",
-    "notes": "Via DOM link heuristic (Playwright)."
-  },
-  {
     "company": "Netlight",
     "job_title": "Sales & Growth Manager",
     "location": "Amsterdam",
@@ -508,6 +406,42 @@
     "date_posted": "2026-10-23",
     "description": "At bunq, we're not just building a banking app; we're reshaping how people around the world experience financial freedom. As a Product Lead - Credit, you\u2019ll be instrumental in empowering our users with the flexible credit they need to support their lifestyle. You'll spearhead the entire credit domain, from ideation to international launch, building innovative solutions that are simple, transparent, and instantly accessible. Take Ownership As Product Lead - Credit, you\u2019ll play a critical role in building a product that truly supports our users' lifestyles. You'll be the driving force behind the mission: \"Give me a credit line to support my lifestyle.\" Own the entire product lifecycle for our credit offerings, from designing and implementing the product and its underlying infrastructure to continuous maintenance and improvement. Drive the strategic launch and expansion of our credit products into our current and new markets, navigating the unique complexities of each region. Obsess over the user journey, collaborating with design and engineering teams to craft a world-class, seamless, and bug-free credit experience. Work hand-in-hand with legal, risk, and compliance teams to ensure our credit products are not only innovative but also fully compliant with all regulatory requirements.",
     "notes": "Via Recruitee API."
+  },
+  {
+    "company": "Vinted Netherlands B.V.",
+    "job_title": "Senior Product Manager, Vinted Go",
+    "location": "Amsterdam",
+    "careers_url": "https://careers.vinted.com/jobs?department=Engineering&location=Amsterdam",
+    "job_url": "https://careers.vinted.com/jobs/4429199101?gh_jid=4429199101",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "description": "Brief info about Vinted&nbsp; Our mission is to make second-hand the first choice, and we're looking for people who want to help us get there. Every day, we work together to help our members buy and sell pre-loved clothing and lifestyle items, giving each piece a second life \u2013 or even a third. The Vinted Group is made up of three business units that support this mission: Vinted Marketplace is Europe\u2019s leading platform for second-hand fashion and a go-to destination for all kinds of pre-loved items, with a growing range of categories. Our platform connects millions of members across 27 markets, helping great items find a new life. Vinted Go enhances the shipping experience with a vast network of over 500,000 pick-up and drop-off points, partnering with more than 60 carriers across Europe, with added services like item verification for peace of mind on high-value pieces. Vinted Pay is the newest part of the Vinted Group, dedicated to bringing secure, reliable payments to buyers and sellers across Europe. Seamlessly integrated into the Vinted app, it helps keep every transaction safe, efficient, and easy for our members. Founded in 2008 in Lithuania, Vinted began as a way for friends to find new homes for clothes they no longer needed. In 2019, we became Lithuania's first unicorn! Today, our headquarters remain in Vilnius, and we've grown with offices across Europe, supported by a team of over 2,500 people.&nbsp; Information about the position&nbsp; Vinted Go is the delivery arm of Vinted, focused on developing products and solutions for seamless shipping and delivery across Europe and the US. Our delivery network includes more than 30,000 pick-up and drop-off (PUDO), thousands of delivery drivers and cutting-edge sorting tech. Our product portfolio spans mobile apps, IoT devices, and autonomous robots. We operate right where high-scale software meets physical hardware, storefront partner operations, and complex logistics. In this high-visibility, high-impact role, you\u2019ll join a dedicated cross-functional product team working in close partnership with Engineering, Product Design, Decision Science, Operations, and external partners, you\u2019ll drive the product roadmap, lead discovery, and build scalable solutions that power physical operations across our network. In this position, you\u2019ll&nbsp; Drive the product strategy and roadmap for your ownership area. Lead the end-to-end discovery, design, development, and launch of products. Collaborate closely with cross-functional partners, including product, business, operations, and external teams. Enable the team to create fast impact, prioritising working software, rapid feedback loops, and live experiments over heavy PRDs. About you&nbsp; Several years of proven product management experience in a fast-paced environment, working effectively with cross-functional teams in a matrix organisation. Strong ownership mindset: a self-starter comfortable driving alignment amid ambiguity, making decisions with incompl",
+    "notes": "Via __NEXT_DATA__ (Playwright)."
+  },
+  {
+    "company": "Vinted Netherlands B.V.",
+    "job_title": "Senior Technical Program Manager, 10x Scale Infrastructure Program",
+    "location": "Amsterdam",
+    "careers_url": "https://careers.vinted.com/jobs?department=Engineering&location=Amsterdam",
+    "job_url": "https://careers.vinted.com/jobs/5027453101?gh_jid=5027453101",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "description": "Brief info about Vinted&nbsp; Our mission is to make second-hand the first choice, and we're looking for people who want to help us get there. Every day, we work together to help our members buy and sell pre-loved clothing and lifestyle items, giving each piece a second life \u2013 or even a third. The Vinted Group is made up of three business units that support this mission: Vinted Marketplace is Europe\u2019s leading platform for second-hand fashion and a go-to destination for all kinds of pre-loved items, with a growing range of categories. Our platform connects millions of members across 27 markets, helping great items find a new life. Vinted Go enhances the shipping experience with a vast network of over 500,000 pick-up and drop-off points, partnering with more than 60 carriers across Europe, with added services like item verification for peace of mind on high-value pieces. Vinted Pay is the newest part of the Vinted Group, dedicated to bringing secure, reliable payments to buyers and sellers across Europe. Seamlessly integrated into the Vinted app, it helps keep every transaction safe, efficient, and easy for our members. Founded in 2008 in Lithuania, Vinted began as a way for friends to find new homes for clothes they no longer needed. In 2019, we became Lithuania's first unicorn! Today, our headquarters remain in Vilnius, and we've grown with offices across Europe, supported by a team of over 2,500 people.&nbsp; Information about the position&nbsp; Vinted's business has grown roughly 50% a year, and our infrastructure has to be ready for 10x today's transaction volume by 2030. It means modernizing how we build, provision, and run infrastructure, with automation and self-service replacing tickets and manual work. We need a Sr. TPM to own the program that makes it happen. The 10x Scale program starts in Foundations, the domain that runs Vinted's data centers, compute, traffic routing, and cloud. It spans hardware and network provisioning, Kubernetes lifecycle automation, hybrid on-prem and cloud clusters, persistent workloads on Kubernetes, network capacity across data centers, and workload rightsizing. Scope is expanding: reaching 10x also depends on Platform, Security, and the product domains whose services run on this infrastructure. You'll be the person who connects all of it. If you want a multi-year program with real technical depth, hard numbers, and visibility at engineering leadership level, this is the role. In this position, you\u2019ll&nbsp; Own the Infrastructure for 10x scale program end to end: turn the target state into a multi-year roadmap with milestones, owners, and outcome metrics, and keep it current as the business and architecture evolve Run a portfolio of 15+ initiatives across compute, data center, network, cloud and other teams, managing the dependencies between them Grow the program beyond Foundations: bring Platform, Security, and product domains into scope, agree what each must deliver, and make those commitments visible in th",
+    "notes": "Via __NEXT_DATA__ (Playwright)."
+  },
+  {
+    "company": "Vinted Netherlands B.V.",
+    "job_title": "Senior Technical Program Manager, Frontend Technologies",
+    "location": "Amsterdam",
+    "careers_url": "https://careers.vinted.com/jobs?department=Engineering&location=Amsterdam",
+    "job_url": "https://careers.vinted.com/jobs/5079680101?gh_jid=5079680101",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "description": "Brief info about Vinted&nbsp; Our mission is to make second-hand the first choice, and we're looking for people who want to help us get there. Every day, we work together to help our members buy and sell pre-loved clothing and lifestyle items, giving each piece a second life \u2013 or even a third. The Vinted Group is made up of three business units that support this mission: Vinted Marketplace is Europe\u2019s leading platform for second-hand fashion and a go-to destination for all kinds of pre-loved items, with a growing range of categories. Our platform connects millions of members across 27 markets, helping great items find a new life. Vinted Go enhances the shipping experience with a vast network of over 500,000 pick-up and drop-off points, partnering with more than 60 carriers across Europe, with added services like item verification for peace of mind on high-value pieces. Vinted Pay is the newest part of the Vinted Group, dedicated to bringing secure, reliable payments to buyers and sellers across Europe. Seamlessly integrated into the Vinted app, it helps keep every transaction safe, efficient, and easy for our members. Founded in 2008 in Lithuania, Vinted began as a way for friends to find new homes for clothes they no longer needed. In 2019, we became Lithuania's first unicorn! Today, our headquarters remain in Vilnius, and we've grown with offices across Europe, supported by a team of over 2,500 people.&nbsp; Information about the position&nbsp; AI is changing how software gets built. We want to use it to ship faster and with higher quality on web, iOS, and Android, with AI agents taking on more of the routine work. We need a Senior Technical Program Manager (TPM) to own the program that makes it happen. The program starts in Frontend Technologies, which builds what every product team ships on: the design system, prototyping tools, delivery pipelines, and observability. It also covers our move to agentic coding. If you want to shape how we build software with AI, in a multi-year program with real technical depth and visibility at engineering leadership level, this is the role. You'll report to the Director of Engineering, Frontend Technologies, and work closely with our staff engineers and engineering managers. In this position, you\u2019ll&nbsp; Own the program end to end: a multi-year roadmap with milestones, owners, and outcome metrics Run cross-platform initiatives across web, iOS, Android, and design system teams, and manage the dependencies between them Lead the move to AI-assisted delivery with our staff engineers: pilot agentic coding workflows, set quality gates, and scale what works Drive adoption across product and platform teams, from design system migrations to new delivery workflows Track the numbers that show progress: delivery speed, pipeline reliability, app performance, and time from idea to live experiment Run the program rhythm and be the single source of truth on status, risks, and trade-offs for engineering leadership You may al",
+    "notes": "Via __NEXT_DATA__ (Playwright)."
   },
   {
     "company": "Sigma Software Group",
