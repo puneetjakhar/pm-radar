@@ -7533,5 +7533,20 @@
   "fit": "Strong strategic background, operational domain experience.",
   "gap": "Language barrier (Dutch) and public sector bureaucracy.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504652443": {
+  "fit": "Mobility/maps domain, MBA, analytical background",
+  "gap": "Insufficient product management experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=07c5d9d3595e99c0": {
+  "fit": "Strong domain/analytical match for operations integration.",
+  "gap": "Requires engineering/coding depth she lacks.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504652565": {
+  "fit": "mobility/maps domain, MBA background",
+  "gap": "lack of product management experience",
+  "by": "groq gpt-oss-120b"
  }
 }
