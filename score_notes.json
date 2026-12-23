@@ -7488,5 +7488,35 @@
   "fit": "Matches operational leadership and stakeholder management experience.",
   "gap": "Ambiguous role, likely requires deeper technical background.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010361246096": {
+  "fit": "Mobility/maps domain, MBA, analytical background",
+  "gap": "No Dutch fluency, limited PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=0ba37ab7b9855908": {
+  "fit": "Strong supply chain and operational domain alignment.",
+  "gap": "Requires 4-7 years of relevant PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010348146886": {
+  "fit": "Matches technical, customer-facing, and analytical orientation.",
+  "gap": "Requires coding skills she lacks.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010360824117": {
+  "fit": "Operations background matches infrastructure/industrial context",
+  "gap": "Dutch fluency likely required for ProRail",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010360336993": {
+  "fit": "Growth, mobility domain",
+  "gap": "Limited PM experience, Dutch needed",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010342567917": {
+  "fit": "Energy domain matches previous industrial experience perfectly.",
+  "gap": "Title implies support-heavy, less strategic product role.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
