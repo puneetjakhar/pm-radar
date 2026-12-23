@@ -7683,5 +7683,30 @@
   "fit": "Matches analytical background and post-MBA level",
   "gap": "No description; generic BA may lack product focus",
   "by": "gemini-3.5-flash"
+ },
+ "https://higher.gs.com/roles/192119": {
+  "fit": "domain mismatch",
+  "gap": "seniority too high",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505981380": {
+  "fit": "MBA, analytical, mobility domain relevance",
+  "gap": "Insufficient senior product management experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=3d5fb168c6109576": {
+  "fit": "Product marketing, digital ad domain",
+  "gap": "Limited Dutch, no full product manager experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504914152": {
+  "fit": "MBA, leadership, domain relevance",
+  "gap": "Limited product experience, Dutch A1",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504912400": {
+  "fit": "MBA, product background",
+  "gap": "Limited GTM, Dutch fluency",
+  "by": "groq gpt-oss-120b"
  }
 }
