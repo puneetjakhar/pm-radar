@@ -7633,5 +7633,30 @@
   "fit": "Relevant operational experience for industrial product",
   "gap": "Likely physical/service-heavy, not pure software PM",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500805318": {
+  "fit": "domain overlap limited",
+  "gap": "no coding, senior engineering mgmt",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499865926": {
+  "fit": "Engineering and technical background, Maastricht location.",
+  "gap": "Requires engineering expertise, not a PM role.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4493819026": {
+  "fit": "Operations/MBA background aligns with product leadership.",
+  "gap": "Title implies experience level exceeds candidate's profile.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505945586": {
+  "fit": "Product Owner role in digital domain",
+  "gap": "Dutch company with potentially mandatory Dutch requirement",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4504488212": {
+  "fit": "Mobility domain, analytical background",
+  "gap": "Insufficient Dutch fluency",
+  "by": "groq gpt-oss-120b"
  }
 }
