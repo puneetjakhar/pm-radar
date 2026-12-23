@@ -7608,5 +7608,15 @@
   "fit": "Domain alignment in logistics and operations.",
   "gap": "Language requirement and Business Analyst vs PM.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504453266": {
+  "fit": "Generic title, aligns with candidate career pivot.",
+  "gap": "Dutch language required, Zelhem is remote.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505949223": {
+  "fit": "Operations and industrial background fits physical services",
+  "gap": "No description; might focus on non-digital services",
+  "by": "gemini-3.5-flash"
  }
 }
