@@ -7718,5 +7718,10 @@
   "fit": "None",
   "gap": "Requires VP seniority, wrong function and location",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4503862007": {
+  "fit": "Matches AI focus and local proximity.",
+  "gap": "Too senior, lacks required product management experience.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
