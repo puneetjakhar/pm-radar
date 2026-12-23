@@ -7578,5 +7578,25 @@
   "fit": "Mobility domain, MBA background",
   "gap": "Lacks senior PM experience",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505933011": {
+  "fit": "Domain match with mobility/maps, MBA background",
+  "gap": "Dutch language fluency required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505909705": {
+  "fit": "Matches PM career pivot, relevant domain exposure.",
+  "gap": "No description; risk of non-tech focus.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505919910": {
+  "fit": "Fits product owner/manager and AI strategy focus.",
+  "gap": "Dutch language fluency is likely mandatory here.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503806154": {
+  "fit": "Matches 'Product Owner' title and operations background.",
+  "gap": "Requires fluent Dutch; likely non-tech operational role.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
