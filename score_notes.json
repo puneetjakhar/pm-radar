@@ -7713,5 +7713,10 @@
   "fit": "Full-time PM role in the Netherlands",
   "gap": "Fashion retail domain; no job description available",
   "by": "gemini-3.5-flash"
+ },
+ "https://higher.gs.com/roles/192125": {
+  "fit": "None",
+  "gap": "Requires VP seniority, wrong function and location",
+  "by": "gemini-3.5-flash"
  }
 }
