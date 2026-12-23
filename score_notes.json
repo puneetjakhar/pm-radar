@@ -7573,5 +7573,10 @@
   "fit": "domain mismatch, limited product experience",
   "gap": "lacks healthcare domain, Dutch language",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504660909": {
+  "fit": "Mobility domain, MBA background",
+  "gap": "Lacks senior PM experience",
+  "by": "groq gpt-oss-120b"
  }
 }
