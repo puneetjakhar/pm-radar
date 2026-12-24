@@ -7808,5 +7808,15 @@
   "fit": "Great domain fit with logistics and operations",
   "gap": "Requires much more PM experience and leadership",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4494632969": {
+  "fit": "Relevant domain or tech PM interest",
+  "gap": "Too senior for post-MBA transition",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4504995334": {
+  "fit": "Hard engineering background matches firmware domain",
+  "gap": "Too senior, requires deep firmware expertise",
+  "by": "gemini-3.1-flash-lite"
  }
 }
