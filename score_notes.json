@@ -7773,5 +7773,10 @@
   "fit": "Strong corporate brand and Dutch location.",
   "gap": "Role is marketing/advertising, not digital product management.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504453266": {
+  "fit": "Generic Product Management role.",
+  "gap": "Dutch language required; likely regional/non-tech firm.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
