@@ -7738,5 +7738,40 @@
   "fit": "Analytical background fits typical BA requirements.",
   "gap": "Not a product role; likely domain-heavy finance.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504000687": {
+  "fit": "domain match, MBA, analytical background",
+  "gap": "limited Dutch proficiency",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4503848616": {
+  "fit": "Analytical background matches complex logistics data platform",
+  "gap": "Candidate lacks sufficient years of PM experience",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495984055": {
+  "fit": "Relevant functional role, matches analytical skillset.",
+  "gap": "Requires Dutch fluency and deep institutional knowledge.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010361246100": {
+  "fit": "Large corporate, Dutch hub, operational product focus",
+  "gap": "Retail domain shift, lacks dedicated PM experience",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504491740": {
+  "fit": "domain aligns, MBA, analytical background",
+  "gap": "lacks fluent Dutch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010361643831": {
+  "fit": "Product management role in the Netherlands",
+  "gap": "Requires fluency in Dutch for public sector",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494200896": {
+  "fit": "Strong corporate brand and Dutch location.",
+  "gap": "Role is marketing/advertising, not digital product management.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
