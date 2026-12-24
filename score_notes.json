@@ -7793,5 +7793,10 @@
   "fit": "Relevant mobility/hardware domain and growth focus",
   "gap": "More marketing/growth than core product management",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500240182": {
+  "fit": "Entry-level analytical role suited for MBA",
+  "gap": "Not a direct Product Manager role",
+  "by": "gemini-3.5-flash"
  }
 }
