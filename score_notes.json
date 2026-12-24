@@ -7723,5 +7723,15 @@
   "fit": "Matches AI focus and local proximity.",
   "gap": "Too senior, lacks required product management experience.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504940704": {
+  "fit": "Operations background aligns with database/tools product management.",
+  "gap": "Lack of Dutch; industry context is construction-specific.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503839992": {
+  "fit": "mobility/maps domain relevance",
+  "gap": "limited Dutch fluency",
+  "by": "groq gpt-oss-120b"
  }
 }
