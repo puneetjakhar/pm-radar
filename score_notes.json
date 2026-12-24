@@ -7778,5 +7778,20 @@
   "fit": "Generic Product Management role.",
   "gap": "Dutch language required; likely regional/non-tech firm.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010362082033": {
+  "fit": "MBA, product leadership",
+  "gap": "Limited GTM experience, Dutch language",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010361909491": {
+  "fit": "Fits junior analytical/operations-focused role.",
+  "gap": "Not a PM role, low career growth.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010360828939": {
+  "fit": "Relevant mobility/hardware domain and growth focus",
+  "gap": "More marketing/growth than core product management",
+  "by": "gemini-3.1-flash-lite"
  }
 }
