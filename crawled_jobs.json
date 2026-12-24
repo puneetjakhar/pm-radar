@@ -13,18 +13,6 @@
   },
   {
     "company": "Adyen N.V.",
-    "job_title": "Principal Product Manager -  Data Foundations",
-    "location": "Amsterdam, Netherlands",
-    "careers_url": "https://careers.adyen.com",
-    "job_url": "https://job-boards.greenhouse.io/adyen/jobs/8396282",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": "2026-12-03",
-    "description": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&amp;M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.&nbsp; For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. The role Adyen runs payments, data, and financial products for businesses like Meta, Uber, H&amp;M, and Microsoft, all on one platform. For two decades, that platform has recorded every transaction across every product we run. No one else holds that record, and no one can copy it. The next step is to make it work as one: data that any engineer, analyst, or AI model can find, trust, and combine without asking first. Data Foundations is the new team that makes that true. We are hiring the product leader who sets its direction and leads us into the future. What you will do Change how Adyen works with data. Set the strategy, then make it the default way every team builds, ships, and consumes data. Turn our data into an edge. Make two decades of depth and breadth connected and reusable, so it powers new products, AI, and better decisions for our customers. Get the balance right. Decide what must be shared and what teams own, from definitions and data contracts to quality bars and access. Enough standards that data combines, enough freedom that teams move fast, and trade-offs that still hold a year later. Lead without authority. Domain teams own their data. Platform engineering runs the stack. You set the standard that connects them, and win the leaders who have to adopt it. Prove it works. Define how we know data is getting better, and show the business value in numbers. Bring new data in. As the platform grows, set the terms on which new data sources join one connected ecosystem. Make platform thinking part of product craft. Help product managers across Adyen see the data their products create as part of the product. Make its ownership, quality, and reuse part of how every team plans and ships. Who you are You have 7+ years in product, with several leading data platform or data infrastructure products at a global tech company. You have worked at the scale where one standard touches hundreds of teams, and you made it stick. You have changed the minds of senior leaders who did not report to you. Your narrative moved VPs. You know modern data practice deeply: data mesh, contracts, semantic layers, catalogues, lineage, quality. You know when each one helps and when it is overhead. You think in systems. You know where central control pays off, and where it slows everyone down. You treat engineers, analysts, and AI models ",
-    "notes": "Dept: Product Management. Via Greenhouse board."
-  },
-  {
-    "company": "Adyen N.V.",
     "job_title": "Senior Product Manager - Split Payments",
     "location": "Amsterdam, Netherlands",
     "careers_url": "https://careers.adyen.com",
@@ -168,50 +156,6 @@
     "notes": "Via Ashby API."
   },
   {
-    "company": "Rabobank Nederland",
-    "job_title": "Product Manager Quality Engineering",
-    "location": "Utrecht Croeselaan 18",
-    "careers_url": "https://rabobank.wd3.myworkdayjobs.com/jobs",
-    "job_url": "https://rabobank.wd3.myworkdayjobs.com/jobs/job/Utrecht-Croeselaan-18/Product-Owner-Secure-Software-Quality---Scanning_JR_00145682",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API."
-  },
-  {
-    "company": "Rabobank Nederland",
-    "job_title": "Product Manager - Software Delivery Platform",
-    "location": "Utrecht Croeselaan 18",
-    "careers_url": "https://rabobank.wd3.myworkdayjobs.com/jobs",
-    "job_url": "https://rabobank.wd3.myworkdayjobs.com/jobs/job/Utrecht-Croeselaan-18/Product-Manager---Software-Delivery-Platform_JR_00146722",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API."
-  },
-  {
-    "company": "Rabobank Nederland",
-    "job_title": "Product Owner IAM Domain Orchestration",
-    "location": "Utrecht Croeselaan 18",
-    "careers_url": "https://rabobank.wd3.myworkdayjobs.com/jobs",
-    "job_url": "https://rabobank.wd3.myworkdayjobs.com/jobs/job/Utrecht-Croeselaan-18/Product-Owner-IAM-Domain-Orchestration_JR_00148924",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API."
-  },
-  {
-    "company": "Rabobank Nederland",
-    "job_title": "Business Analyst D Migration",
-    "location": "Utrecht, Winthontlaan 171",
-    "careers_url": "https://rabobank.wd3.myworkdayjobs.com/jobs",
-    "job_url": "https://rabobank.wd3.myworkdayjobs.com/jobs/job/Utrecht-Winthontlaan-171/Business-Analyst-D-Migration_JR_00148798",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API."
-  },
-  {
     "company": "BCG Amsterdam",
     "job_title": "Product Management",
     "location": "Netherlands",
@@ -272,6 +216,18 @@
     "notes": "Via DOM link heuristic (Playwright)."
   },
   {
+    "company": "Oliver Wyman Amsterdam",
+    "job_title": "Oliver Wyman - Forward Deployed Engineer \u2014 Data & Analytics Job ID is R_366366",
+    "location": "Netherlands",
+    "careers_url": "https://careers.marsh.com/global/en/oliver-wyman-early-careers-search",
+    "job_url": "https://careers.marsh.com/global/en/job/R_366366/Oliver-Wyman-Forward-Deployed-Engineer-\u2014-Data-Analytics",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "description": "",
+    "notes": "Via DOM link heuristic (Playwright)."
+  },
+  {
     "company": "KPMG Netherlands",
     "job_title": "Product Owner / Manager Innovation Audit",
     "location": "Netherlands",
@@ -301,6 +257,18 @@
     "location": "Netherlands",
     "careers_url": "https://careers.sbmoffshore.com/go/The-Netherlands/8785302/",
     "job_url": "https://careers.sbmoffshore.com/job/Rotterdam-Office-Product-Development-Lead-%28S%29/1375265757/",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "description": "",
+    "notes": "Via DOM link heuristic (Playwright)."
+  },
+  {
+    "company": "Fugro N.V.",
+    "job_title": "Commercial\n\nProduct Manager Common Data Backbone\n\nNetherlands",
+    "location": "Netherlands",
+    "careers_url": "https://www.fugro.com/careers/countries/netherlands",
+    "job_url": "https://www.fugro.com/careers/jobs/R0032686-product-manager-common-data-backbone",
     "visa_support": null,
     "relocation_support": null,
     "date_posted": null,
@@ -486,6 +454,17 @@
     "date_posted": null,
     "description": "",
     "notes": "Via DOM link heuristic (Playwright)."
+  },
+  {
+    "company": "Zendesk Netherlands B.V.",
+    "job_title": "Senior Sales Product Specialist",
+    "location": "7 Locations",
+    "careers_url": "https://zendesk.wd1.myworkdayjobs.com/zendesk",
+    "job_url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Remote-United-Kingdom/Senior-Sales-Product-Specialist_R35901",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API."
   },
   {
     "company": "Axon Netherlands B.V.",
