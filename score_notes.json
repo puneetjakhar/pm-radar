@@ -7733,5 +7733,10 @@
   "fit": "mobility/maps domain relevance",
   "gap": "limited Dutch fluency",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504929963": {
+  "fit": "Analytical background fits typical BA requirements.",
+  "gap": "Not a product role; likely domain-heavy finance.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
