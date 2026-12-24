@@ -7818,5 +7818,10 @@
   "fit": "Hard engineering background matches firmware domain",
   "gap": "Too senior, requires deep firmware expertise",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=f1a0f1e4c98af169": {
+  "fit": "Strong operational process and stakeholder management skills.",
+  "gap": "Dutch language barrier, lacks required 3-5 years experience.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
