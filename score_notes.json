@@ -7798,5 +7798,15 @@
   "fit": "Entry-level analytical role suited for MBA",
   "gap": "Not a direct Product Manager role",
   "by": "gemini-3.5-flash"
+ },
+ "https://job-boards.greenhouse.io/flexport/jobs/8512746": {
+  "fit": "Domain alignment in logistics and operations.",
+  "gap": "Candidate is too junior for GPM role.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504972854": {
+  "fit": "Great domain fit with logistics and operations",
+  "gap": "Requires much more PM experience and leadership",
+  "by": "gemini-3.5-flash"
  }
 }
