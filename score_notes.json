@@ -7818,5 +7818,25 @@
   "fit": "Hard engineering background matches firmware domain",
   "gap": "Too senior, requires deep firmware expertise",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=f1a0f1e4c98af169": {
+  "fit": "process/analytics focus",
+  "gap": "insufficient Dutch fluency",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://wk.wd3.myworkdayjobs.com/External/job/USA---Houston-TX-Allen-Pkwy/Senior-Product-Manager--Financial-Solutions----Hybrid--Houston-USA--R0061201_R0061201": {
+  "fit": "Wolters Kluwer is a large enterprise company",
+  "gap": "Outside Netherlands, senior title, wrong domain",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4503899980": {
+  "fit": "Client-facing, analytical, potentially strategic role.",
+  "gap": "Requires engineering/coding skills candidate lacks.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://wk.wd3.myworkdayjobs.com/External/job/USA-CA-Remote/Director--Product-Strategy---Transformation--IC-Hands-On-Product---AI-Leader----Remote-R0061853_R0061853": {
+  "fit": "Product strategy alignment",
+  "gap": "Director title, US remote location, overqualified seniority",
+  "by": "gemini-3.5-flash"
  }
 }
