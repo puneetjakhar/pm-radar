@@ -7838,5 +7838,15 @@
   "fit": "Product strategy alignment",
   "gap": "Director title, US remote location, overqualified seniority",
   "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=3db946e3a0d55850": {
+  "fit": "Matches product-oriented mindset and technical affinity.",
+  "gap": "Heavy marketing/content focus; Dutch language barrier.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=a30ce3a479260559": {
+  "fit": "Matches Product Owner scope and mid-level seniority",
+  "gap": "Posting written in Dutch; requires Salesforce admin skills",
+  "by": "gemini-3.5-flash"
  }
 }
