@@ -7868,5 +7868,10 @@
   "fit": "Strong quantitative/analytical MBA background matches role.",
   "gap": "Not a product role; Retail/FMCG domain disconnect.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=c9ddf9ae176fcd14": {
+  "fit": "Strong operational, energy-sector, and process management alignment.",
+  "gap": "Requires CRM/Dynamics expertise and Dutch fluency.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
