@@ -7848,5 +7848,15 @@
   "fit": "Matches Product Owner scope and mid-level seniority",
   "gap": "Posting written in Dutch; requires Salesforce admin skills",
   "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=6e8bda7703fc6f96": {
+  "fit": "Consulting and operations background matches domain focus.",
+  "gap": "Requires coding skills and production software experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504211986": {
+  "fit": "Energy domain alignment and PO title match",
+  "gap": "No description; CRM focus; potential Dutch language requirement",
+  "by": "gemini-3.5-flash"
  }
 }
