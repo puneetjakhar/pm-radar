@@ -7873,5 +7873,15 @@
   "fit": "Strong operational, energy-sector, and process management alignment.",
   "gap": "Requires CRM/Dynamics expertise and Dutch fluency.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506322354": {
+  "fit": "Product Owner roles align with her skillset",
+  "gap": "Title is senior; Dutch proficiency likely required",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=e95bf072cbcabcc8": {
+  "fit": "Domain overlap in hardware and industrial strategy",
+  "gap": "Requires executive Director experience far exceeding candidate background",
+  "by": "gemini-3.5-flash"
  }
 }
