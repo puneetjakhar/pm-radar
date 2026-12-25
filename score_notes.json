@@ -7893,5 +7893,10 @@
   "fit": "Product Owner function aligns with PM path.",
   "gap": "Salesforce admin tasks dilute pure product focus.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506353918": {
+  "fit": "Junior level in Amsterdam",
+  "gap": "Requires coding/engineering skills she lacks",
+  "by": "gemini-3.5-flash"
  }
 }
