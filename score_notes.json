@@ -7898,5 +7898,15 @@
   "fit": "Junior level in Amsterdam",
   "gap": "Requires coding/engineering skills she lacks",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4505246235": {
+  "fit": "MBA, analytical background",
+  "gap": "CRM domain, limited product experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504495337": {
+  "fit": "MBA, analytical, domain match",
+  "gap": "Limited Dutch fluency",
+  "by": "groq gpt-oss-120b"
  }
 }
