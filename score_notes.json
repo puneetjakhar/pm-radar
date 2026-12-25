@@ -7898,5 +7898,20 @@
   "fit": "Junior level in Amsterdam",
   "gap": "Requires coding/engineering skills she lacks",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4505246235": {
+  "fit": "CRM domain, analytical background",
+  "gap": "Limited CRM product experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504529981": {
+  "fit": "Domain interest aligns with technical background",
+  "gap": "Requires fluent Dutch; lacks direct cybersecurity experience",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504495337": {
+  "fit": "Full-time PM role in the Netherlands",
+  "gap": "No description provided; unknown Dutch/experience requirements",
+  "by": "gemini-3.5-flash"
  }
 }
