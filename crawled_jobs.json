@@ -168,6 +168,17 @@
     "notes": "Via Ashby API."
   },
   {
+    "company": "ING Bank N.V.",
+    "job_title": "Product Owner for Savings",
+    "location": "ACT (Amsterdam - Acanthus)",
+    "careers_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN",
+    "job_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN/job/ACT-Amsterdam---Acanthus/Product-Owner---Product-Manager-for-Savings_REQ-10124476",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API."
+  },
+  {
     "company": "Philips Electronics Nederland B.V.",
     "job_title": "Revenue Growth Manager -Consumer Store Western Europe",
     "location": "Amsterdam",
@@ -184,50 +195,6 @@
     "location": "Amsterdam",
     "careers_url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers",
     "job_url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Amsterdam/Mobile-App-Advertising-and-Growth-Manager-Personal-Health---MCC---WH_593320",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API."
-  },
-  {
-    "company": "Wolters Kluwer N.V.",
-    "job_title": "Senior Product Manager - Identity & Access Management (IAM)",
-    "location": "NLD - Alphen Aan Den Rijn",
-    "careers_url": "https://wk.wd3.myworkdayjobs.com/External",
-    "job_url": "https://wk.wd3.myworkdayjobs.com/External/job/NLD---Alphen-Aan-Den-Rijn/Senior-Product-Manager---Identity---Access-Management--IAM-_R0061114",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API."
-  },
-  {
-    "company": "Wolters Kluwer N.V.",
-    "job_title": "Director, Product Platform",
-    "location": "NLD - Alphen Aan Den Rijn",
-    "careers_url": "https://wk.wd3.myworkdayjobs.com/External",
-    "job_url": "https://wk.wd3.myworkdayjobs.com/External/job/NLD---Alphen-Aan-Den-Rijn/Director--Product-Platform_R0060056",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API."
-  },
-  {
-    "company": "Wolters Kluwer N.V.",
-    "job_title": "Senior Product Manager, Data Platform",
-    "location": "2 Locations",
-    "careers_url": "https://wk.wd3.myworkdayjobs.com/External",
-    "job_url": "https://wk.wd3.myworkdayjobs.com/External/job/NLD---Alphen-Aan-Den-Rijn/Senior-Product-Manager--Data-Platform_R0059110",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API."
-  },
-  {
-    "company": "Rabobank Nederland",
-    "job_title": "Product Owner IAM Domain Orchestration",
-    "location": "Utrecht Croeselaan 18",
-    "careers_url": "https://rabobank.wd3.myworkdayjobs.com/jobs",
-    "job_url": "https://rabobank.wd3.myworkdayjobs.com/jobs/job/Utrecht-Croeselaan-18/Product-Owner-IAM-Domain-Orchestration_JR_00148924",
     "visa_support": null,
     "relocation_support": null,
     "date_posted": null,
@@ -287,18 +254,6 @@
     "location": "Netherlands",
     "careers_url": "https://careers.bcg.com/global/en/locations/the-netherlands",
     "job_url": "https://careers.bcg.com/global/en/job/56304/Forward-Deployed-AI-Scientist-Netherlands-BCG-X",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "description": "",
-    "notes": "Via DOM link heuristic (Playwright)."
-  },
-  {
-    "company": "Oliver Wyman Amsterdam",
-    "job_title": "Oliver Wyman - Forward Deployed Engineer \u2014 Data & Analytics Job ID is R_366366",
-    "location": "Netherlands",
-    "careers_url": "https://careers.marsh.com/global/en/oliver-wyman-early-careers-search",
-    "job_url": "https://careers.marsh.com/global/en/job/R_366366/Oliver-Wyman-Forward-Deployed-Engineer-\u2014-Data-Analytics",
     "visa_support": null,
     "relocation_support": null,
     "date_posted": null,
@@ -414,6 +369,18 @@
     "notes": "Dept: Product. Via Greenhouse board."
   },
   {
+    "company": "Just Eat Takeaway.com",
+    "job_title": "Digital Growth Lead",
+    "location": "Amsterdam Office",
+    "careers_url": "https://careers.justeattakeaway.com/global/en/the-netherlands",
+    "job_url": "https://wd3.myworkdaysite.com/recruiting/takeaway/JET-ECS-R/job/Amsterdam-Office/Digital-Growth-Lead_R_054528/apply",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "description": "",
+    "notes": "Via XHR interception (Playwright)."
+  },
+  {
     "company": "Picnic Technologies B.V.",
     "job_title": "Product Analyst Consumer App",
     "location": "Amsterdam, Netherlands",
@@ -436,18 +403,6 @@
     "date_posted": null,
     "description": "",
     "notes": "Via Picnic RSC slug extraction."
-  },
-  {
-    "company": "Goldman Sachs Bank Europe SE, Amsterdam Branch",
-    "job_title": "Controllers-Product Controllers-Senior Analyst- Bengaluru\nBengaluru\u00b7India\n\u00b7Senior Analyst",
-    "location": "Netherlands",
-    "careers_url": "https://higher.gs.com/roles",
-    "job_url": "https://higher.gs.com/roles/189852",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "description": "",
-    "notes": "Via DOM link heuristic (Playwright)."
   },
   {
     "company": "Netlight",
@@ -544,17 +499,6 @@
     "date_posted": null,
     "description": "",
     "notes": "Via DOM link heuristic (Playwright)."
-  },
-  {
-    "company": "NVIDIA Netherlands B.V.",
-    "job_title": "Senior Forward Deployed Engineer, Post-Training",
-    "location": "3 Locations",
-    "careers_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
-    "job_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Netherlands-Remote/Senior-Solutions-Architect--FDE_JR2031044-1",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API."
   },
   {
     "company": "Axon Netherlands B.V.",
