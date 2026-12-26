@@ -7923,5 +7923,10 @@
   "fit": "Operations background and analytical skills fit",
   "gap": "Ops analyst role, not digital product management",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4504529981": {
+  "fit": "Government digital transformation aligns with business background.",
+  "gap": "Requires fluent Dutch, likely senior level experience.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
