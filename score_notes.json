@@ -7928,5 +7928,10 @@
   "fit": "Government digital transformation aligns with business background.",
   "gap": "Requires fluent Dutch, likely senior level experience.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://careers.bol.com/en/job/senior-product-manager-pricing/": {
+  "fit": "Strong analytical background fits pricing strategy challenges.",
+  "gap": "Requires 4-7 years of direct PM experience.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
