@@ -7933,5 +7933,15 @@
   "fit": "Strong analytical background fits pricing strategy challenges.",
   "gap": "Requires 4-7 years of direct PM experience.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=3d47845160f20efa": {
+  "fit": "Operational process improvement experience is relevant.",
+  "gap": "Dutch language required; pure operations/BA role.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=9da42a9f0a93e23b": {
+  "fit": "Strong operations and process improvement background",
+  "gap": "Posting in Dutch; not tech PM role",
+  "by": "gemini-3.5-flash"
  }
 }
