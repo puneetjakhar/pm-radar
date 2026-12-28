@@ -8008,5 +8008,10 @@
   "fit": "Analytical MBA, cross‑functional leadership",
   "gap": "No AI experience, pharma domain, limited Dutch",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504574785": {
+  "fit": "Operations background at ONGC",
+  "gap": "Not a tech product management role",
+  "by": "gemini-3.5-flash"
  }
 }
