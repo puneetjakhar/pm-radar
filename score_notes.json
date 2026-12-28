@@ -7968,5 +7968,25 @@
   "fit": "Relevant industrial/operations domain background",
   "gap": "No description available; distant location from Rotterdam",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4506690800": {
+  "fit": "Mobility domain, strong analytical background",
+  "gap": "No proven product shipping",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4505567506": {
+  "fit": "Junior role fits post-MBA profile perfectly",
+  "gap": "Minimal; Sendcloud is e-commerce, not industrial",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505002098": {
+  "fit": "PM title matches target role aspirations.",
+  "gap": "Joolz focuses on physical consumer strollers.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4504798043": {
+  "fit": "Matches candidate's target role and domain interest.",
+  "gap": "Lacks specific, multi-year proven PM experience.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
