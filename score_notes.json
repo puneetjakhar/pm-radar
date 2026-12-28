@@ -8033,5 +8033,10 @@
   "fit": "PM role in target location",
   "gap": "Requires Senior PM experience and domain knowledge",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4506823480": {
+  "fit": "Rotterdam location and analytical/operations background match.",
+  "gap": "Pure finance role; lacks core product focus.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
