@@ -8063,5 +8063,20 @@
   "fit": "Matches operations background and analytical skill set.",
   "gap": "Not a pure Product Management role.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505579487": {
+  "fit": "product ownership, analytics background",
+  "gap": "no NetSuite experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4506694636": {
+  "fit": "Matches desired role, domain-agnostic, Netherlands-based.",
+  "gap": "Lack of full-time software PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505596313": {
+  "fit": "Strong academic background and analytical experience.",
+  "gap": "Lacks proven full-time PM track record.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
