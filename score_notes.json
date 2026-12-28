@@ -8038,5 +8038,25 @@
   "fit": "Rotterdam location and analytical/operations background match.",
   "gap": "Pure finance role; lacks core product focus.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010363085459": {
+  "fit": "domain relevance, MBA",
+  "gap": "senior level, insufficient experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010355663314": {
+  "fit": "Operations-heavy industry aligns with her background.",
+  "gap": "Title is non-product; excludes career pivot.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505020065": {
+  "fit": "Domain & analytical strength",
+  "gap": "Limited PM track record",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010363157799": {
+  "fit": "Matches consulting-heavy, client-facing, analytical product roles.",
+  "gap": "Requires coding/engineering skills she lacks.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
