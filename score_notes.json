@@ -8013,5 +8013,25 @@
   "fit": "Operations background at ONGC",
   "gap": "Not a tech product management role",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4505013625": {
+  "fit": "entry-level product role",
+  "gap": "no Dutch fluency",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010364755433": {
+  "fit": "Relevant technical analytical background, AI interest.",
+  "gap": "Pharma domain mismatch, likely requires specific experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010363021632": {
+  "fit": "Matches 'Product Manager' title aspirations.",
+  "gap": "Marketing focus, likely lacks software product depth.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506829040": {
+  "fit": "PM role in target location",
+  "gap": "Requires Senior PM experience and domain knowledge",
+  "by": "gemini-3.5-flash"
  }
 }
