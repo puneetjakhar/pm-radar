@@ -7958,5 +7958,15 @@
   "fit": "Junior tech role in Netherlands location",
   "gap": "Likely requires software coding skills",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4506696133": {
+  "fit": "Matches Product Owner scope and analytical strength.",
+  "gap": "Language (Dutch) and likely domain/technical mismatch.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506698168": {
+  "fit": "Relevant industrial/operations domain background",
+  "gap": "No description available; distant location from Rotterdam",
+  "by": "gemini-3.5-flash"
  }
 }
