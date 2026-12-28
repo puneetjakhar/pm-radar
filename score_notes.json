@@ -7953,5 +7953,10 @@
   "fit": "Matches desired role type and seniority level.",
   "gap": "Lack of full-time product management experience.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506162666": {
+  "fit": "Junior tech role in Netherlands location",
+  "gap": "Likely requires software coding skills",
+  "by": "gemini-3.5-flash"
  }
 }
