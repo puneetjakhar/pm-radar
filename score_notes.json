@@ -8058,5 +8058,10 @@
   "fit": "Matches consulting-heavy, client-facing, analytical product roles.",
   "gap": "Requires coding/engineering skills she lacks.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506844193": {
+  "fit": "Matches operations background and analytical skill set.",
+  "gap": "Not a pure Product Management role.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
