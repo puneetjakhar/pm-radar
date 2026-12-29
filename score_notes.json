@@ -8193,5 +8193,10 @@
   "fit": "Strong quantitative, analytical, and domain background.",
   "gap": "Candidate is too junior for VP level.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506243370": {
+  "fit": "Strong engineering background and MBA",
+  "gap": "Requires senior PM experience she lacks",
+  "by": "gemini-3.5-flash"
  }
 }
