@@ -8108,5 +8108,30 @@
   "fit": "Operations/domain background aligns with industrial product role.",
   "gap": "Likely sales/account-heavy, lacks clear tech product focus.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010356692315": {
+  "fit": "MBA, analytical, domain edge modest",
+  "gap": "Limited product shipping experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010363245999": {
+  "fit": "Matches energy domain and MBA-level strategic capacity.",
+  "gap": "Lacks proven full-time product management experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010354641847": {
+  "fit": "Strong industry overlap with operations and hardware.",
+  "gap": "Candidate lacks required years of PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010363068472": {
+  "fit": "Domain overlap, MBA, leadership",
+  "gap": "No Salesforce admin experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4507043062": {
+  "fit": "Relevant operational background and analytical mindset",
+  "gap": "Requires senior experience she does not possess",
+  "by": "gemini-3.1-flash-lite"
  }
 }
