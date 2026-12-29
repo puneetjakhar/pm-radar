@@ -73,18 +73,6 @@
   },
   {
     "company": "Adyen N.V.",
-    "job_title": "Strategy and Program Manager, Global Operations",
-    "location": "Amsterdam, Netherlands",
-    "careers_url": "https://careers.adyen.com",
-    "job_url": "https://job-boards.greenhouse.io/adyen/jobs/8360175",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": "2026-11-06",
-    "description": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&amp;M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.&nbsp; For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle uni que technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. The role&nbsp; We're looking for a Strategy &amp; Program Manager to help shape the future of Adyen's Global Operations.&nbsp;Our customers\u2019 needs are changing quickly. They increasingly work through AI agents and expect service that is instant, proactive, and already knows their context. The same shift is coming for our own teams. As routine work moves to intelligent systems, the value of our people moves to judgment, complex problems, and relationships. You'll help define what Adyen's service model looks like next, and lead the programs that make it real. That means deciding where to focus first, designing how Operations, Commercial, Product, and Engineering build together, and bringing a global organization of 1,000+ people along as their roles evolve. This is a role for a strategic operator who is energized by building something new. You won't be tracking tasks. You'll take on the hardest, least-defined problems in the organization, turn them into structures that scale, and see them through to adoption. Your focus will shift as priorities shift, so expect a broad scope and an environment that keeps changing. What you\u2019ll do Shape what comes next: Help define how our service model evolves as AI changes what customers expect and what our teams can do, and turn that direction into a program with clear priorities. Audit how work really gets done: Scope the manual processes that create bottlenecks for our teams and our customers. Size each one and decide what to change, what to automate, and how. Turn reactive into proactive: Look at what our teams do today and find the signals that let us act before a merchant has to ask. Turn those signals into value for customers and into new ways of working. Co-design and build with Product, Engineering, and Commercial: Work cross-functionally to scope, sequence, and ship the tools our own teams need, with clear ownership and a shared way to set priorities. Build AI into how we work: Work out where agents, simple automation, or people should lead, and re-engineer processes, data, and roles to match, beyond adopting a tool. Bring the organization with you: Plan how roles, skills, and ways of working evolve, and make sure new tools are adopted and not only launched. Prove it with data: Define the outcomes that matter, set baselines, and show what is getting better for our mercha",
-    "notes": "Dept: Strategy & Execution. Via Greenhouse board."
-  },
-  {
-    "company": "Adyen N.V.",
     "job_title": "Vice President of Product Management, In Store Experience",
     "location": "Amsterdam, Netherlands",
     "careers_url": "https://careers.adyen.com",
@@ -245,6 +233,18 @@
     "location": "Netherlands",
     "careers_url": "https://careers.bcg.com/global/en/locations/the-netherlands",
     "job_url": "https://careers.bcg.com/global/en/job/56304/Forward-Deployed-AI-Scientist-Netherlands-BCG-X",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "description": "",
+    "notes": "Via DOM link heuristic (Playwright)."
+  },
+  {
+    "company": "Oliver Wyman Amsterdam",
+    "job_title": "Oliver Wyman - Forward Deployed Engineer \u2014 Data & Analytics Job ID is R_366366",
+    "location": "Netherlands",
+    "careers_url": "https://careers.marsh.com/global/en/oliver-wyman-early-careers-search",
+    "job_url": "https://careers.marsh.com/global/en/job/R_366366/Oliver-Wyman-Forward-Deployed-Engineer-\u2014-Data-Analytics",
     "visa_support": null,
     "relocation_support": null,
     "date_posted": null,
@@ -454,6 +454,17 @@
     "date_posted": null,
     "description": "",
     "notes": "Via DOM link heuristic (Playwright)."
+  },
+  {
+    "company": "NVIDIA Netherlands B.V.",
+    "job_title": "Senior Forward Deployed Engineer, Post-Training",
+    "location": "3 Locations",
+    "careers_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
+    "job_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Netherlands-Remote/Senior-Solutions-Architect--FDE_JR2031044-1",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API."
   },
   {
     "company": "Axon Netherlands B.V.",

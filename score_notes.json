@@ -8168,5 +8168,15 @@
   "fit": "energy/AI platform domain match",
   "gap": "no PM track record, limited Dutch",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4507049511": {
+  "fit": "Low-barrier entry for an MBA graduate.",
+  "gap": "Non-product role; likely disconnected from software strategy.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4507063069": {
+  "fit": "Product Owner role in the Netherlands",
+  "gap": "No job description available to verify requirements",
+  "by": "gemini-3.5-flash"
  }
 }
