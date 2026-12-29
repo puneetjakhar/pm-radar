@@ -8198,5 +8198,10 @@
   "fit": "Strong engineering background and MBA",
   "gap": "Requires senior PM experience she lacks",
   "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=8038efac99cc3be0": {
+  "fit": "Strong commercial and international stakeholder management experience.",
+  "gap": "This is FMCG marketing, not a tech role.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
