@@ -8138,5 +8138,35 @@
   "fit": "Product role located in the Netherlands",
   "gap": "Posting in Dutch and non-digital installation sector",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4506200653": {
+  "fit": "Domain & analytical skills align",
+  "gap": "Limited product ownership experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4506214188": {
+  "fit": "Relevant operational experience",
+  "gap": "Physical goods role, not tech product management",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505884565": {
+  "fit": "Matches desired seniority and product domain.",
+  "gap": "Lack of full-time software PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505883926": {
+  "fit": "Product-focused, domain-relevant",
+  "gap": "Lacks full product manager experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4506211075": {
+  "fit": "MBA, domain relevance, entry‑level",
+  "gap": "Lacks explicit seniority details",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=cf5dd9c39eb7df50": {
+  "fit": "energy/AI platform domain match",
+  "gap": "no PM track record, limited Dutch",
+  "by": "groq gpt-oss-120b"
  }
 }
