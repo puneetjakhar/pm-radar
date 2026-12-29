@@ -8088,5 +8088,15 @@
   "fit": "Strong quantitative and analytical background.",
   "gap": "Candidate lacks required senior-level PM experience.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505064996": {
+  "fit": "Matches operations background and supply chain experience.",
+  "gap": "Likely physical hardware focus, not software product.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=92fbe893cb2f78e7": {
+  "fit": "Covers operations and commercial optimization",
+  "gap": "Dutch language required, physical leisure product",
+  "by": "gemini-3.5-flash"
  }
 }
