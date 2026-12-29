@@ -8133,5 +8133,10 @@
   "fit": "Relevant operational background and analytical mindset",
   "gap": "Requires senior experience she does not possess",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506203814": {
+  "fit": "Product role located in the Netherlands",
+  "gap": "Posting in Dutch and non-digital installation sector",
+  "by": "gemini-3.5-flash"
  }
 }
