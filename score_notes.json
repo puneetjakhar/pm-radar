@@ -8178,5 +8178,20 @@
   "fit": "Product Owner role in the Netherlands",
   "gap": "No job description available to verify requirements",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4506236123": {
+  "fit": "MBA, analytical, domain relevant",
+  "gap": "No full-time product manager experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4506209188": {
+  "fit": "Strong match for industrial/energy sector PM",
+  "gap": "No description; unclear specific seniority or requirements",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://higher.gs.com/roles/184170": {
+  "fit": "Strong quantitative, analytical, and domain background.",
+  "gap": "Candidate is too junior for VP level.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
