@@ -8228,5 +8228,15 @@
   "fit": "Rotterdam location, industrial/energy domain potential",
   "gap": "Dutch title suggests Dutch fluency required",
   "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=ea7194c2136e2ec7": {
+  "fit": "Strong analytical, domain edge limited",
+  "gap": "No construction program experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4506286808": {
+  "fit": "Matches Product Owner role for MBA pivot.",
+  "gap": "Agency role, unclear tech product scope.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
