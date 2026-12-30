@@ -8238,5 +8238,15 @@
   "fit": "Matches Product Owner role for MBA pivot.",
   "gap": "Agency role, unclear tech product scope.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4507389364": {
+  "fit": "Relevant B2B/technical ERP domain alignment.",
+  "gap": "Requires deeper experience than currently possessed.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4507392071": {
+  "fit": "Matches domain interest; fits general PM scope.",
+  "gap": "Lack of proven full-time PM track record.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
