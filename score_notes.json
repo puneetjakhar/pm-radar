@@ -8273,5 +8273,15 @@
   "fit": "Strong operational background and engineering degree.",
   "gap": "Heavy construction/data center project management, not PM.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010365601856": {
+  "fit": "Product title aligns with career goal.",
+  "gap": "FunZone is family entertainment; likely non-digital product.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010366329720": {
+  "fit": "Amsterdam location, digital customer experience domain",
+  "gap": "Senior level, banking domain, not PM role",
+  "by": "gemini-3.5-flash"
  }
 }
