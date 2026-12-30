@@ -8218,5 +8218,15 @@
   "fit": "Strong domain match in utilities and energy",
   "gap": "Likely requires hands-on coding and software engineering",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4507373299": {
+  "fit": "Matches potential in strategy and analytics.",
+  "gap": "Lacks required 4-6 years PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506511955": {
+  "fit": "Rotterdam location, industrial/energy domain potential",
+  "gap": "Dutch title suggests Dutch fluency required",
+  "by": "gemini-3.5-flash"
  }
 }
