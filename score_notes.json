@@ -8248,5 +8248,15 @@
   "fit": "Matches domain interest; fits general PM scope.",
   "gap": "Lack of proven full-time PM track record.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505389423": {
+  "fit": "Energy sector expertise fits Enexis perfectly.",
+  "gap": "Requires Dutch fluency, limited PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505388487": {
+  "fit": "Strong energy domain alignment from ONGC background",
+  "gap": "Dutch job title implies fluent Dutch required",
+  "by": "gemini-3.5-flash"
  }
 }
