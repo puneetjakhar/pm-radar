@@ -8258,5 +8258,15 @@
   "fit": "Strong energy domain alignment from ONGC background",
   "gap": "Dutch job title implies fluent Dutch required",
   "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=f9650356f4f74b2f": {
+  "fit": "Analyst role bridging business and engineering",
+  "gap": "Senior level, domain gap in banking",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4507352855": {
+  "fit": "Amsterdam location, AI tech space",
+  "gap": "Requires engineering/coding skills she lacks",
+  "by": "gemini-3.5-flash"
  }
 }
