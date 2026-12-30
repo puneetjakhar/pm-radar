@@ -8268,5 +8268,10 @@
   "fit": "Amsterdam location, AI tech space",
   "gap": "Requires engineering/coding skills she lacks",
   "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=7816d48b4ceef821": {
+  "fit": "Strong operational background and engineering degree.",
+  "gap": "Heavy construction/data center project management, not PM.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
