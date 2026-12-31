@@ -8303,5 +8303,20 @@
   "fit": "Full-time PM role in the Netherlands",
   "gap": "No job description to assess detailed requirements",
   "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=3fbec90593cc6e2b": {
+  "fit": "Industrial domain relevance",
+  "gap": "Lacks construction program management experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4504212872": {
+  "fit": "Matches operational background and analytical skill set.",
+  "gap": "Requires senior experience and technical cloud expertise.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505754040": {
+  "fit": "Good fit for PO title, location match",
+  "gap": "Unknown requirements; insurance/legal domain may require Dutch",
+  "by": "gemini-3.5-flash"
  }
 }
