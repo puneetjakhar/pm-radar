@@ -8288,5 +8288,10 @@
   "fit": "Strong engineering background and operational leadership",
   "gap": "Construction project management, not software product management",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4506730297": {
+  "fit": "PM title aligns with MBA profile.",
+  "gap": "Lack of ML experience and domain specificity.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
