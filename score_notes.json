@@ -8293,5 +8293,15 @@
   "fit": "PM title aligns with MBA profile.",
   "gap": "Lack of ML experience and domain specificity.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010362992597": {
+  "fit": "Matches 'Product Owner' career interest.",
+  "gap": "Likely requires fluent Dutch; limited tech scope.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4505765057": {
+  "fit": "Full-time PM role in the Netherlands",
+  "gap": "No job description to assess detailed requirements",
+  "by": "gemini-3.5-flash"
  }
 }
