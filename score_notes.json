@@ -8318,5 +8318,10 @@
   "fit": "Good fit for PO title, location match",
   "gap": "Unknown requirements; insurance/legal domain may require Dutch",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4506700649": {
+  "fit": "Program management open to MBA skills",
+  "gap": "Not a digital product management role",
+  "by": "gemini-3.5-flash"
  }
 }
