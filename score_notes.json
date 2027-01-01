@@ -8323,5 +8323,10 @@
   "fit": "Program management open to MBA skills",
   "gap": "Not a digital product management role",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4505699908": {
+  "fit": "Government digital product role aligns with background",
+  "gap": "Requires fluent Dutch; Politie usually mandates it",
+  "by": "gemini-3.1-flash-lite"
  }
 }
