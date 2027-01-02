@@ -8333,5 +8333,10 @@
   "fit": "Large, established Dutch corporate environment.",
   "gap": "Candidate is too junior; executive leadership required.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010366262152": {
+  "fit": "Large-scale project management and operational experience",
+  "gap": "Not a product role; focuses on physical construction",
+  "by": "gemini-3.1-flash-lite"
  }
 }
