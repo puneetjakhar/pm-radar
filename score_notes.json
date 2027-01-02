@@ -8343,5 +8343,10 @@
   "fit": "Matches PM role and mobility domain.",
   "gap": "Missing full-time PM experience, description unknown.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4506023894": {
+  "fit": "Strong mobility domain match for post-MBA",
+  "gap": "No job description to verify experience requirements",
+  "by": "gemini-3.5-flash"
  }
 }
