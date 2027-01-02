@@ -8338,5 +8338,10 @@
   "fit": "Large-scale project management and operational experience",
   "gap": "Not a product role; focuses on physical construction",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4507125201": {
+  "fit": "Matches PM role and mobility domain.",
+  "gap": "Missing full-time PM experience, description unknown.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
